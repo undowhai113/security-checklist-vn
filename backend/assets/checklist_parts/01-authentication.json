@@ -1,0 +1,174 @@
+{
+  "order": 1,
+  "slug": "authentication",
+  "title": "Xác thực & Mật khẩu",
+  "description": "Bảo vệ thông tin đăng nhập cho các tài khoản trực tuyến của bạn",
+  "intro": "Phần lớn các vụ rò rỉ dữ liệu được ghi nhận đều bắt nguồn từ việc dùng mật khẩu yếu, mật khẩu mặc định hoặc mật khẩu bị đánh cắp (theo [báo cáo này của Verizon](https://www.verizon.com/business/resources/2016/DBIR_2016_Report.pdf)). Hãy đặt mật khẩu dài, mạnh và không trùng lặp, quản lý chúng bằng trình quản lý mật khẩu an toàn, bật xác thực 2 yếu tố (2FA), theo dõi cảnh báo rò rỉ dữ liệu và luôn cẩn trọng khi đăng nhập vào tài khoản.",
+  "icon": "password",
+  "softwareLinks": [
+    {
+      "title": "Trình quản lý mật khẩu",
+      "url": "https://awesome-privacy.xyz/essentials/password-managers"
+    },
+    {
+      "title": "Xác thực 2 yếu tố (2FA)",
+      "url": "https://awesome-privacy.xyz/essentials/2-factor-authentication"
+    }
+  ],
+  "checklist": [
+    {
+      "id": "authentication:use-a-strong-password",
+      "order": 1,
+      "point": "Dùng mật khẩu mạnh",
+      "priority": "essential",
+      "details": "Nếu mật khẩu quá ngắn hoặc chứa từ phổ thông, địa danh hay tên riêng, kẻ xấu có thể dễ dàng đoán ra hoặc dò bằng công cụ tự động (brute force). Cách đơn giản nhất để tạo mật khẩu mạnh là đặt thật dài (từ 12 ký tự trở lên). Bạn có thể ghép nhiều từ thành một cụm mật khẩu (passphrase), hoặc dùng trình tạo mật khẩu để sinh chuỗi ký tự ngẫu nhiên. Hãy thử kiểm tra trên [công cụ How Secure Is My Password của Security.org](https://security.org/how-secure-is-my-password/) để thấy mật khẩu thông thường bị bẻ khóa nhanh đến mức nào. Xem thêm hướng dẫn tạo mật khẩu mạnh tại [securityinabox.org](https://securityinabox.org/en/passwords/passwords/)."
+    },
+    {
+      "id": "authentication:don-t-reuse-passwords",
+      "order": 2,
+      "point": "Không dùng lại cùng một mật khẩu",
+      "priority": "essential",
+      "details": "Nếu bạn dùng chung một mật khẩu cho nhiều nơi và chẳng may một trang web bị lộ dữ liệu, kẻ xấu có thể dễ dàng xâm nhập các tài khoản còn lại của bạn. Chúng thường chạy công cụ tự động thử đăng nhập hàng loạt, gọi là tấn công nhồi thông tin đăng nhập (Credential Stuffing). Rủi ro này rất phổ biến nhưng cách phòng tránh lại đơn giản: hãy đặt một mật khẩu riêng biệt cho mỗi tài khoản trực tuyến."
+    },
+    {
+      "id": "authentication:use-a-secure-password-manager",
+      "order": 3,
+      "point": "Sử dụng trình quản lý mật khẩu an toàn",
+      "priority": "essential",
+      "details": "Hầu như không ai có thể tự nhớ hàng trăm mật khẩu vừa mạnh vừa khác nhau. Trình quản lý mật khẩu sẽ giúp bạn tạo, lưu trữ và tự động điền thông tin đăng nhập. Toàn bộ mật khẩu được mã hóa và bảo vệ bằng duy nhất một mật khẩu chính (master password), nên bạn chỉ cần nhớ mật khẩu này và đảm bảo nó thật mạnh. Đa số ứng dụng đều có tiện ích mở rộng cho trình duyệt và bản trên điện thoại để tự điền trên mọi thiết bị. Một lựa chọn toàn diện và dễ dùng là [Bitwarden](https://awesome-privacy.xyz/essentials/password-managers/bitwarden), hoặc bạn có thể tham khảo thêm danh sách [Trình quản lý mật khẩu đáng tin cậy](https://awesome-privacy.xyz/essentials/password-managers)."
+    },
+    {
+      "id": "authentication:avoid-sharing-passwords",
+      "order": 4,
+      "point": "Tránh chia sẻ mật khẩu",
+      "priority": "essential",
+      "details": "Đôi khi bạn cần cho người khác dùng chung tài khoản, nhưng nhìn chung nên hạn chế vì điều này làm tăng nguy cơ lộ tài khoản. Nếu thật sự bắt buộc phải chia sẻ (chẳng hạn khi làm việc nhóm trên tài khoản chung), hãy dùng tính năng chia sẻ tích hợp sẵn trong trình quản lý mật khẩu."
+    },
+    {
+      "id": "authentication:enable-2-factor-authentication",
+      "order": 5,
+      "point": "Bật xác thực 2 yếu tố (2FA)",
+      "priority": "essential",
+      "details": "Xác thực 2 yếu tố (2FA) yêu cầu bạn cung cấp hai lớp kiểm chứng khi đăng nhập: thứ bạn biết (mật khẩu) và thứ bạn đang giữ (như mã xác thực trên điện thoại). Nhờ vậy, ngay cả khi kẻ xấu có được mật khẩu qua lừa đảo, mã độc hay rò rỉ dữ liệu, chúng vẫn không thể vào tài khoản của bạn. Cách thiết lập rất đơn giản: tải một [ứng dụng xác thực (Authenticator)](https://github.com/Lissy93/awesome-privacy#2-factor-authentication) về điện thoại, sau đó vào phần cài đặt bảo mật của tài khoản và làm theo hướng dẫn để bật 2FA. Lần tới khi đăng nhập trên thiết bị mới, bạn chỉ cần nhập mã hiển thị trên ứng dụng (mã này hoạt động không cần Internet và thường tự đổi sau mỗi 30 giây)."
+    },
+    {
+      "id": "authentication:keep-backup-codes-safe",
+      "order": 6,
+      "point": "Cất giữ mã khôi phục dự phòng cẩn thận",
+      "priority": "essential",
+      "details": "Khi bật xác thực đa yếu tố, hệ thống thường cấp cho bạn một bộ mã dự phòng để dùng trong trường hợp mất điện thoại, hỏng thiết bị hoặc không truy cập được phương thức 2FA. Hãy bảo quản các mã này ở nơi an toàn để tránh thất lạc hoặc bị người khác xem trộm. Bạn nên ghi ra giấy hoặc lưu ở vị trí an toàn trên máy (ví dụ: thiết bị lưu trữ ngoại tuyến hoặc tệp/ổ đĩa đã mã hóa). Đừng lưu mã dự phòng chung trong trình quản lý mật khẩu vì dữ liệu 2FA và mật khẩu nên được tách riêng."
+    },
+    {
+      "id": "authentication:sign-up-for-breach-alerts",
+      "order": 7,
+      "point": "Đăng ký nhận cảnh báo rò rỉ dữ liệu",
+      "priority": "optional",
+      "details": "Sau khi một trang web gặp sự cố rò rỉ nghiêm trọng, dữ liệu bị đánh cắp thường bị phát tán trên mạng. Một số dịch vụ tổng hợp các tập dữ liệu rò rỉ này để bạn tra cứu xem email của mình có bị lộ hay không. Bạn có thể đăng ký theo dõi trên [Mozilla Monitor](https://monitor.mozilla.org), [Have I Been Pwned](https://haveibeenpwned.com) và [DeHashed](https://dehashed.com) để nhận thông báo ngay khi email xuất hiện trong một vụ rò rỉ mới, từ đó kịp thời đổi mật khẩu cho các tài khoản bị ảnh hưởng. [Have I Been Pwned](https://awesome-privacy.xyz/security-tools/online-tools/have-i-been-pwned) còn hỗ trợ cảnh báo theo toàn bộ tên miền, rất hữu ích nếu bạn dùng bí danh email qua dịch vụ [chuyển tiếp thư ẩn danh](https://github.com/Lissy93/awesome-privacy#anonymous-mail-forwarding)."
+    },
+    {
+      "id": "authentication:shield-your-password-pin",
+      "order": 8,
+      "point": "Che chắn khi nhập mật khẩu hoặc mã PIN",
+      "priority": "optional",
+      "details": "Khi nhập mật khẩu ở nơi công cộng, hãy để ý tránh góc quay trực tiếp của camera giám sát và đảm bảo không ai đứng phía sau nhìn lén qua vai. Nên dùng tay che khi gõ mật khẩu hoặc mã PIN, đồng thời tránh bật chế độ hiển thị rõ mật khẩu trên màn hình."
+    },
+    {
+      "id": "authentication:update-critical-passwords-periodically",
+      "order": 9,
+      "point": "Định kỳ đổi mật khẩu cho các tài khoản quan trọng",
+      "priority": "optional",
+      "details": "Rò rỉ cơ sở dữ liệu xảy ra khá thường xuyên, và rất có thể một vài mật khẩu của bạn đã bị lộ đâu đó trên mạng. Thỉnh thoảng cập nhật lại mật khẩu cho các tài khoản nhạy cảm sẽ giúp giảm rủi ro này. Tuy nhiên, miễn là mật khẩu của bạn đủ dài, mạnh và không dùng trùng, bạn không cần đổi quá thường xuyên, mỗi năm một lần là đủ. Việc ép buộc nhân viên trong tổ chức phải đổi mật khẩu định kỳ hiện [không còn được khuyến nghị](https://web.archive.org/web/20200303190807/https://duo.com/decipher/microsoft-will-no-longer-recommend-forcing-periodic-password-changes), vì điều đó dễ khiến mọi người chọn mật khẩu yếu hơn cho dễ nhớ."
+    },
+    {
+      "id": "authentication:don-t-save-your-password-in-browsers",
+      "order": 10,
+      "point": "Không lưu mật khẩu trên trình duyệt",
+      "priority": "optional",
+      "details": "Hầu hết trình duyệt hiện nay đều hỏi có muốn lưu thông tin đăng nhập hay không. Bạn nên từ chối, vì mật khẩu lưu trên trình duyệt không phải lúc nào cũng được mã hóa chặt chẽ và có thể bị người khác khai thác để truy cập tài khoản. Thay vào đó, hãy dùng một trình quản lý mật khẩu chuyên dụng để lưu trữ và tự động điền."
+    },
+    {
+      "id": "authentication:avoid-logging-in-on-someone-else-s-device",
+      "order": 11,
+      "point": "Tránh đăng nhập trên thiết bị của người khác",
+      "priority": "optional",
+      "details": "Hạn chế đăng nhập tài khoản trên máy tính của người khác vì bạn không thể chắc chắn thiết bị đó sạch mã độc. Đặc biệt cảnh giác với máy tính công cộng, nơi phần mềm độc hại và công cụ theo dõi xuất hiện nhiều hơn. Việc dùng thiết bị lạ cực kỳ rủi ro đối với các tài khoản quan trọng như ngân hàng trực tuyến. Nếu bắt buộc phải sử dụng, hãy luôn mở cửa sổ ẩn danh/riêng tư (nhấn `Ctrl+Shift+N` hoặc `Cmd+Shift+N`) để trình duyệt không lưu lại mật khẩu, cookie và lịch sử truy cập."
+    },
+    {
+      "id": "authentication:avoid-password-hints",
+      "order": 12,
+      "point": "Tránh dùng gợi ý mật khẩu",
+      "priority": "optional",
+      "details": "Một số trang web cho phép bạn đặt câu gợi ý mật khẩu, nhưng chúng thường rất dễ bị người khác đoán ra. Nếu hệ thống bắt buộc phải điền gợi ý, hãy nhập một chuỗi ngẫu nhiên rồi lưu lại trong trình quản lý mật khẩu (`Trường học đầu tiên: 6D-02-8B-!a-E8-8F-81`)."
+    },
+    {
+      "id": "authentication:never-answer-online-security-questions-truthfull",
+      "order": 13,
+      "point": "Không trả lời thật các câu hỏi bảo mật trực tuyến",
+      "priority": "optional",
+      "details": "Khi một trang web yêu cầu đặt câu hỏi bảo mật (như nơi sinh, tên thời con gái của mẹ hay chiếc xe đầu tiên), đừng nhập thông tin thật. Kẻ xấu có thể tìm ra những chi tiết này rất dễ dàng trên mạng xã hội hoặc qua kỹ nghệ xã hội (lừa khai thác thông tin). Thay vào đó, hãy bịa ra câu trả lời giả và lưu vào trình quản lý mật khẩu. Nên dùng các từ có thật thay vì chuỗi ký tự ngẫu nhiên, như [phân tích tại đây](https://news.ycombinator.com/item?id=29244870)."
+    },
+    {
+      "id": "authentication:don-t-use-a-4-digit-pin",
+      "order": 14,
+      "point": "Không dùng mã PIN 4 chữ số",
+      "priority": "optional",
+      "details": "Đừng dùng mã PIN ngắn để khóa điện thoại hay máy tính. Hãy chuyển sang mật khẩu dạng chữ hoặc mã PIN dài hơn nhiều. Mã chỉ gồm chữ số rất dễ bị dò ra: một mã PIN 4 số chỉ có 10.000 tổ hợp, trong khi một mã 4 ký tự gồm cả chữ và số có tới 7,4 triệu tổ hợp."
+    },
+    {
+      "id": "authentication:avoid-using-sms-for-2fa",
+      "order": 15,
+      "point": "Tránh dùng SMS cho xác thực 2FA",
+      "priority": "optional",
+      "details": "Khi bật xác thực đa yếu tố, hãy ưu tiên mã OTP từ ứng dụng xác thực hoặc khóa bảo mật phần cứng nếu dịch vụ hỗ trợ. Tin nhắn SMS dễ bị tấn công qua các thủ đoạn phổ biến như [chiếm đoạt SIM (SIM-swapping)](https://www.maketecheasier.com/sim-card-hijacking) và [nghe lén tin nhắn](https://secure-voice.com/ss7_attacks). Bạn cũng không thể biết chắc số điện thoại của mình có được lưu trữ an toàn hay bị dùng cho mục đích khác không. Xét về thực tế, SMS còn phụ thuộc vào sóng di động và đôi khi gửi tới rất chậm. Nếu một trang web bắt buộc phải có số điện thoại nhận SMS để khôi phục tài khoản, bạn có thể cân nhắc mua thêm một SIM trả trước chỉ dành riêng cho việc này."
+    },
+    {
+      "id": "authentication:avoid-using-your-pm-to-generate-otps",
+      "order": 16,
+      "point": "Không dùng trình quản lý mật khẩu để tạo mã OTP",
+      "priority": "advanced",
+      "details": "Nhiều trình quản lý mật khẩu hiện có sẵn tính năng tạo mã 2FA. Tuy nhiên, tốt nhất bạn không nên dùng chung trình quản lý mật khẩu chính làm ứng dụng tạo mã 2FA, vì nếu kho mật khẩu bị xâm nhập, kẻ xấu sẽ nắm luôn cả hai lớp bảo vệ. Hãy tách riêng bằng một [ứng dụng xác thực độc lập](https://github.com/Lissy93/awesome-privacy#2-factor-authentication) trên điện thoại hoặc máy tính."
+    },
+    {
+      "id": "authentication:avoid-face-unlock",
+      "order": 17,
+      "point": "Hạn chế mở khóa bằng nhận diện khuôn mặt",
+      "priority": "advanced",
+      "details": "Đa số điện thoại và laptop ngày nay hỗ trợ mở khóa khuôn mặt bằng cách dùng camera so sánh ảnh chụp mặt bạn với dữ liệu đã lưu. Cách này rất tiện, nhưng có không ít phương pháp để [qua mặt tính năng này](https://www.forbes.com/sites/jvchamary/2017/09/18/security-apple-face-id-iphone-x/) nhằm truy cập thiết bị, chẳng hạn dùng ảnh kỹ thuật số hoặc tái tạo khuôn mặt từ video camera giám sát. Khác với mật khẩu chỉ mình bạn biết, ảnh và video khuôn mặt của bạn rất dễ bị tìm thấy trên Internet hoặc từ hệ thống camera công cộng."
+    },
+    {
+      "id": "authentication:watch-out-for-keyloggers",
+      "order": 18,
+      "point": "Cảnh giác với thiết bị ghi phím (keylogger)",
+      "priority": "advanced",
+      "details": "[Keylogger phần cứng](https://en.wikipedia.org/wiki/Hardware_keylogger) là thiết bị vật lý được gắn xen giữa bàn phím và cổng USB để ghi lại toàn bộ phím bạn gõ, đôi khi còn gửi dữ liệu về máy chủ từ xa. Nó cho phép kẻ tấn công thu thập mọi thứ bạn nhập, bao gồm cả mật khẩu. Cách phòng tránh tốt nhất là kiểm tra cổng cắm USB mỗi khi bạn rời khỏi máy tính rồi quay lại. Keylogger cũng có thể bị giấu bên trong vỏ bàn phím, nên hãy để ý xem vỏ có dấu hiệu bị cạy mở hay không, và cân nhắc mang theo bàn phím riêng khi đi làm. Dữ liệu nhập qua bàn phím ảo, dán từ bộ nhớ tạm (clipboard) hoặc do trình quản lý mật khẩu tự điền sẽ không bị keylogger phần cứng ghi lại."
+    },
+    {
+      "id": "authentication:consider-a-hardware-token",
+      "order": 19,
+      "point": "Cân nhắc dùng khóa bảo mật phần cứng",
+      "priority": "advanced",
+      "details": "Khóa bảo mật U2F/FIDO2 là thiết bị cắm cổng USB (hoặc chạm NFC) dùng để xác minh danh tính khi đăng nhập thay cho việc nhập mã OTP từ ứng dụng. Một số sản phẩm tiêu biểu gồm [SoloKey](https://solokeys.com) và [NitroKey](https://www.nitrokey.com). Loại khóa này mang lại nhiều lợi ích bảo mật vượt trội: vì trình duyệt giao tiếp trực tiếp với khóa và kiểm tra chứng chỉ TLS của trang web, nó không thể bị đánh lừa bởi trang giả mạo. Bạn có thể xem thêm [bài giải thích này](https://security.stackexchange.com/a/71704) để hiểu rõ cơ chế an toàn của khóa FIDO U2F. Tất nhiên, hãy cất giữ khóa cẩn thận hoặc luôn mang theo bên mình. Nhiều tài khoản trực tuyến cũng cho phép bật cùng lúc nhiều phương thức 2FA để dự phòng."
+    },
+    {
+      "id": "authentication:use-passkeys-where-available",
+      "order": 20,
+      "point": "Sử dụng Passkey ở những dịch vụ có hỗ trợ",
+      "priority": "optional",
+      "details": "Passkey (còn gọi là FIDO2 WebAuthn) là phương thức đăng nhập không cần mật khẩu, vừa an toàn vừa tiện lợi hơn mật khẩu truyền thống. Nó dựa vào sinh trắc học trên thiết bị của bạn (vân tay, nhận diện khuôn mặt) hoặc mã PIN để xác thực, đồng thời có khả năng chống lại các cuộc tấn công lừa đảo (phishing). Hiện nhiều dịch vụ lớn như Google, Apple, Microsoft và GitHub đã hỗ trợ passkey. Bạn nên bật passkey cho các tài khoản có hỗ trợ để thay thế mật khẩu hoặc dùng làm lớp 2FA bổ sung."
+    },
+    {
+      "id": "authentication:consider-offline-password-manager",
+      "order": 21,
+      "point": "Cân nhắc dùng trình quản lý mật khẩu ngoại tuyến",
+      "priority": "advanced",
+      "details": "Để tăng mức độ an toàn, một trình quản lý mật khẩu mã hóa chạy ngoại tuyến sẽ giúp bạn nắm toàn quyền kiểm soát dữ liệu của mình. [KeePass](https://awesome-privacy.xyz/essentials/password-managers/keepass) là lựa chọn rất phổ biến, đi kèm nhiều [plugin](https://keepass.info/plugins.html) và các phiên bản cộng đồng mở rộng thêm tính năng lẫn độ tương thích. Một số ứng dụng phổ biến gồm: [KeePassXC](https://keepassxc.org) (máy tính), [KeePassDX](https://www.keepassdx.com) (Android) và [StrongBox](https://apps.apple.com/us/app/strongbox-password-safe/id897283731) (iOS). Hạn chế là cách này có thể kém tiện hơn đôi chút với một số người, và bạn sẽ phải tự sao lưu cũng như bảo quản tệp dữ liệu an toàn."
+    },
+    {
+      "id": "authentication:consider-unique-usernames",
+      "order": 22,
+      "point": "Cân nhắc dùng tên đăng nhập riêng cho từng tài khoản",
+      "priority": "advanced",
+      "details": "Đặt mật khẩu khác nhau cho mỗi tài khoản là bước đầu rất tốt, nhưng nếu bạn dùng thêm tên đăng nhập, email hoặc số điện thoại riêng biệt cho từng dịch vụ thì kẻ xấu sẽ càng khó xâm nhập hơn nhiều. Cách đơn giản nhất để có nhiều địa chỉ email là dùng tính năng tạo bí danh tự động để chuyển tiếp thư ẩn danh. Khi đó, mọi thư gửi tới `[batky]@tenmiencuaban.com` đều sẽ đổ về hộp thư chính, giúp bạn dùng một email riêng cho mỗi tài khoản (xem [Danh sách nhà cung cấp bí danh email](https://github.com/Lissy93/awesome-privacy#mail-forwarding)). Với tên đăng nhập, bạn có thể để trình quản lý mật khẩu tạo, lưu và tự điền. Còn số điện thoại ảo thì có thể tạo thông qua nhà cung cấp dịch vụ VOIP."
+    }
+  ]
+}

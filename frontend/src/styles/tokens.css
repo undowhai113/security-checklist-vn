@@ -1,0 +1,72 @@
+/* Hallmark · macrostructure: Split Hero + Modular Index · studied: yes
+ * theme: studied-DNA (source: https://quiz.cyaz.vn/)
+ * paper: #f6f7f9 (light neutral-cool) · surface: #ffffff · tint: #eef3fa
+ * primary: #0a4d94 (enterprise navy-blue) · accent: #b8913a (warm gold, <=5% footprint)
+ * display & body: Be Vietnam Pro (self-hosted WOFF2, roman headings) · mono: ui-monospace
+ * nav: sticky white single-row · footer: Ft1 minimal brand + copyright
+ * Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5
+ */
+
+:root {
+  /* Brand & Accent */
+  --color-primary: #0a4d94;
+  --color-accent: #b8913a;
+  --color-primary-hover: color-mix(in srgb, var(--color-primary) 86%, #000000);
+  --color-primary-soft: color-mix(in srgb, var(--color-primary) 7%, #ffffff);
+  --color-primary-line: color-mix(in srgb, var(--color-primary) 22%, #ffffff);
+  --color-navy: color-mix(in srgb, var(--color-primary) 32%, #060e1c);
+  --color-navy-2: color-mix(in srgb, var(--color-primary) 42%, #0a1526);
+  --color-gold-soft: color-mix(in srgb, var(--color-accent) 14%, #ffffff);
+  --color-gold-line: color-mix(in srgb, var(--color-accent) 36%, #ffffff);
+  --color-gold-ink: color-mix(in srgb, var(--color-accent) 72%, #2a1d03);
+  --color-ink-brand: color-mix(in srgb, var(--color-primary) 58%, #06132a);
+
+  /* Paper & Neutral Ink */
+  --color-paper: #f6f7f9;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #fafbfc;
+  --color-hero-tint: #eef3fa;
+  --color-ink: #101828;
+  --color-ink-2: #344054;
+  --color-muted: #667085;
+  --color-faint: #98a2b3;
+  --color-line: #e4e7ec;
+  --color-line-2: #f2f4f7;
+  --color-input-border: #d0d5dd;
+
+  /* Semantic Status */
+  --color-ok: #067647;
+  --color-ok-dot: #17b26a;
+  --color-ok-bg: #ecfdf3;
+  --color-ok-line: #abefc6;
+
+  --color-warn: #b54708;
+  --color-warn-dot: #f79009;
+  --color-warn-bg: #fffaeb;
+  --color-warn-line: #fedf89;
+
+  --color-bad: #b42318;
+  --color-bad-dot: #f04438;
+  --color-bad-bg: #fef3f2;
+  --color-bad-line: #fecdca;
+
+  /* Typography */
+  --font-display: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-body: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Consolas, "Liberation Mono", monospace;
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 16px;
+  --shadow-1: 0 1px 2px rgba(16, 24, 40, 0.05);
+  --shadow-2: 0 1px 3px rgba(16, 24, 40, 0.08), 0 1px 2px rgba(16, 24, 40, 0.04);
+  --shadow-hero-card: 0 32px 64px -28px rgba(10, 40, 90, 0.28), 0 2px 6px rgba(16, 24, 40, 0.05);
+  --shadow-hover: 0 20px 40px -22px rgba(10, 40, 90, 0.26);
+  --shadow-modal: 0 20px 40px -12px rgba(16, 24, 40, 0.22);
+
+  /* Layout & Safe Areas */
+  --container-max: 1160px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+}

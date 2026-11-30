@@ -1,0 +1,175 @@
+{
+  "order": 3,
+  "slug": "email",
+  "title": "Bảo mật Email",
+  "description": "Bảo vệ cánh cổng dẫn vào mọi tài khoản trực tuyến của bạn",
+  "intro": "Gần 50 năm kể từ bức thư điện tử đầu tiên được gửi đi, email vẫn là một phần quen thuộc trong đời sống hằng ngày và sẽ còn tiếp tục như vậy trong thời gian dài. Dù chúng ta đặt rất nhiều niềm tin vào email, thực tế đáng ngạc nhiên là nền tảng hạ tầng này vốn kém an toàn ngay từ thiết kế ban đầu. Các vụ lừa đảo qua email [ngày càng gia tăng](https://www.csoonline.com/article/3247670/email/email-security-in-2018.html), và nếu không áp dụng những biện pháp cơ bản, bạn rất dễ gặp rủi ro.\n\nNếu kẻ xấu chiếm được hộp thư của bạn, chúng sẽ nắm trong tay cánh cổng để xâm nhập hàng loạt tài khoản khác thông qua chức năng đặt lại mật khẩu. Vì vậy, bảo mật email là yếu tố cốt lõi cho sự an toàn số của bạn.\n\nNhững công ty lớn cung cấp dịch vụ email \"miễn phí\" cũng không có tiếng tăm tốt trong việc tôn trọng quyền riêng tư: Gmail từng bị phát hiện [tổng hợp danh sách lịch sử mua sắm của bạn](https://www.cnbc.com/2019/05/17/google-gmail-tracks-purchase-history-how-to-delete-it.html) từ các hóa đơn trong hộp thư. Yahoo từng bị phát hiện quét nội dung email theo thời gian thực [cho các cơ quan giám sát của Mỹ](https://www.reuters.com/article/us-yahoo-nsa-exclusive-idUSKCN1241YT). Thậm chí các nhà quảng cáo còn [được cấp quyền tiếp cận](https://thenextweb.com/insider/2018/08/29/both-yahoo-and-aol-are-scanning-customer-emails-to-attract-advertisers) hộp thư người dùng Yahoo và AOL để \"nhận diện và phân nhóm khách hàng tiềm năng dựa trên ngữ cảnh tín hiệu mua sắm và các giao dịch trước đây\".",
+  "icon": "email",
+  "softwareLinks": [
+    {
+      "title": "Nhà cung cấp Email bảo mật",
+      "url": "https://github.com/Lissy93/awesome-privacy#encrypted-email"
+    },
+    {
+      "title": "Dịch vụ chuyển tiếp thư (Mail Forwarding)",
+      "url": "https://github.com/Lissy93/awesome-privacy#anonymous-mail-forwarding"
+    },
+    {
+      "title": "Máy chủ Email cấu hình sẵn",
+      "url": "https://github.com/Lissy93/awesome-privacy#pre-configured-mail-servers"
+    },
+    {
+      "title": "Ứng dụng quản lý Email (Email Clients)",
+      "url": "https://github.com/Lissy93/awesome-privacy#email-clients"
+    }
+  ],
+  "checklist": [
+    {
+      "id": "email:have-more-than-one-email-address",
+      "order": 1,
+      "point": "Sử dụng nhiều hơn một địa chỉ email",
+      "priority": "essential",
+      "details": "Hãy tách riêng một địa chỉ email cho các giao dịch, tài khoản quan trọng và một địa chỉ khác cho những thư thông thường như bản tin quảng cáo hay đăng ký nhận tin. Việc phân tách này giúp giảm mức độ thiệt hại nếu xảy ra rò rỉ dữ liệu và giúp bạn dễ khôi phục tài khoản hơn khi có sự cố."
+    },
+    {
+      "id": "email:keep-email-address-private",
+      "order": 2,
+      "point": "Giữ kín địa chỉ email chính",
+      "priority": "essential",
+      "details": "Đừng công khai địa chỉ email chính của bạn trên mạng, vì địa chỉ email thường là điểm khởi đầu cho phần lớn các cuộc tấn công lừa đảo (phishing)."
+    },
+    {
+      "id": "email:keep-your-account-secure",
+      "order": 3,
+      "point": "Bảo vệ chặt tài khoản email",
+      "priority": "essential",
+      "details": "Đặt mật khẩu dài và không dùng trùng ở nơi khác, bật xác thực 2 yếu tố (2FA) và luôn cẩn trọng khi đăng nhập. Tài khoản email chính là điểm đột nhập dễ dàng nhất để kẻ xấu chiếm toàn bộ các tài khoản trực tuyến khác của bạn."
+    },
+    {
+      "id": "email:disable-automatic-loading-of-remote-content",
+      "order": 4,
+      "point": "Tắt tự động tải nội dung từ xa trong email",
+      "priority": "essential",
+      "details": "Email có thể chứa các nội dung tải từ máy chủ bên ngoài như hình ảnh hoặc tệp định dạng, và thường tự động tải khi bạn mở thư. Bạn nên tắt tính năng này vì nó làm lộ địa chỉ IP, thông tin thiết bị và thường bị dùng để theo dõi. Xem thêm chi tiết trong [bài viết này](https://www.theverge.com/2019/7/3/20680903/email-pixel-trackers-how-to-stop-images-automatic-download)."
+    },
+    {
+      "id": "email:use-plaintext",
+      "order": 5,
+      "point": "Ưu tiên dùng email dạng văn bản thuần (Plaintext)",
+      "priority": "optional",
+      "details": "Email trên Internet có hai định dạng chính là văn bản thuần (plaintext) và HTML. Văn bản thuần an toàn và riêng tư hơn nhiều, vì thư HTML thường nhúng mã định danh trong đường link và hình ảnh để thu thập dữ liệu cá nhân cũng như hành vi người dùng. Ngoài ra, trình phân tích HTML của ứng dụng email còn tiềm ẩn nguy cơ bị khai thác thực thi mã từ xa, điều không thể xảy ra khi dùng văn bản thuần. Bạn có thể xem thêm thông tin và cách cài đặt cho nhà cung cấp email của mình tại [UsePlaintext.email](https://useplaintext.email/)."
+    },
+    {
+      "id": "email:don-t-connect-third-party-apps-to-your-email-acc",
+      "order": 6,
+      "point": "Không kết nối ứng dụng bên thứ ba với tài khoản email",
+      "priority": "optional",
+      "details": "Khi bạn cấp toàn quyền truy cập hộp thư cho một ứng dụng hoặc tiện ích bên thứ ba, họ gần như có thể đọc toàn bộ thư và nội dung bên trong mà không bị cản trở, kéo theo rủi ro rất lớn về bảo mật lẫn quyền riêng tư."
+    },
+    {
+      "id": "email:don-t-share-sensitive-data-via-email",
+      "order": 7,
+      "point": "Không gửi dữ liệu nhạy cảm qua email",
+      "priority": "optional",
+      "details": "Email rất dễ bị chặn đọc trên đường truyền, đồng thời bạn cũng không biết môi trường lưu trữ email của người nhận có an toàn hay không. Vì vậy, đừng coi email là kênh an toàn để trao đổi thông tin mật, trừ khi nội dung đó đã được mã hóa."
+    },
+    {
+      "id": "email:consider-switching-to-a-secure-mail-provider",
+      "order": 8,
+      "point": "Cân nhắc chuyển sang nhà cung cấp email bảo mật",
+      "priority": "optional",
+      "details": "Các nhà cung cấp uy tín và chú trọng bảo mật như [Forward Email](https://awesome-privacy.xyz/communication/mail-forwarding/forward-email), [ProtonMail](https://awesome-privacy.xyz/communication/encrypted-email/protonmail) và [Tutanota](https://awesome-privacy.xyz/communication/encrypted-email/tuta) hỗ trợ mã hóa đầu cuối, bảo vệ toàn diện quyền riêng tư cùng nhiều tính năng an toàn chuyên sâu. Khác với dịch vụ email phổ thông, toàn bộ thư đều được mã hóa nên không ai ngoài bạn có thể đọc hộp thư của mình."
+    },
+    {
+      "id": "email:use-smart-key",
+      "order": 9,
+      "point": "Dùng khóa bảo mật USB Smart Key",
+      "priority": "advanced",
+      "details": "OpenPGP không hỗ trợ tính năng bảo mật chuyển tiếp (Forward Secrecy), nghĩa là nếu khóa riêng tư của bạn hoặc người nhận bị đánh cắp, toàn bộ thư mã hóa trước đó đều có thể bị giải mã. Do đó, việc bảo vệ khóa riêng tư cực kỳ quan trọng. Một giải pháp an toàn là dùng USB Smart Key để ký số hoặc giải mã thư trực tiếp mà khóa riêng tư không bao giờ rời khỏi thiết bị USB."
+    },
+    {
+      "id": "email:use-aliasing-anonymous-forwarding",
+      "order": 10,
+      "point": "Dùng bí danh email và chuyển tiếp ẩn danh",
+      "priority": "advanced",
+      "details": "Bí danh email (email aliasing) cho phép mọi thư gửi tới `[batky]@tenmiencuaban.com` đều chuyển về hộp thư chính của bạn. Nhờ đó, bạn có thể dùng một địa chỉ email riêng biệt cho mỗi dịch vụ khi đăng ký. Nếu một ngày bỗng nhận được thư rác, bạn chỉ cần chặn đúng bí danh đó và biết ngay công ty nào đã làm lộ địa chỉ email của mình."
+    },
+    {
+      "id": "email:subaddressing",
+      "order": 11,
+      "point": "Sử dụng địa chỉ phụ (Subaddressing)",
+      "priority": "optional",
+      "details": "Một cách thay thế cho bí danh email là dùng địa chỉ phụ (subaddressing), trong đó mọi ký tự sau dấu `+` sẽ được bỏ qua khi giao thư. Cách này giúp bạn theo dõi đơn vị nào đã chia sẻ hoặc làm lộ địa chỉ email của mình, nhưng khác với bí danh ẩn danh, nó không ngăn được việc địa chỉ email thật bị lộ."
+    },
+    {
+      "id": "email:use-a-custom-domain",
+      "order": 12,
+      "point": "Sử dụng tên miền riêng cho email",
+      "priority": "advanced",
+      "details": "Dùng tên miền riêng giúp bạn không bị phụ thuộc vào địa chỉ do nhà cung cấp email cấp phát. Nhờ đó, bạn có thể dễ dàng chuyển sang nhà cung cấp khác trong tương lai mà không phải lo lắng nếu dịch vụ cũ ngừng hoạt động."
+    },
+    {
+      "id": "email:sync-with-a-client-for-backup",
+      "order": 13,
+      "point": "Đồng bộ với ứng dụng email để sao lưu cục bộ",
+      "priority": "advanced",
+      "details": "Để tránh bị mất quyền truy cập email tạm thời hoặc vĩnh viễn khi gặp sự cố bất ngờ (như máy chủ gián đoạn hoặc khóa tài khoản), bạn có thể dùng ứng dụng như Thunderbird để đồng bộ và sao lưu thư từ nhiều tài khoản qua giao thức IMAP, lưu trực tiếp trên thiết bị chính của mình."
+    },
+    {
+      "id": "email:be-careful-with-mail-signatures",
+      "order": 14,
+      "point": "Cẩn trọng với chữ ký email",
+      "priority": "advanced",
+      "details": "Bạn không thể biết hệ thống email của người nhận an toàn đến đâu. Hiện có nhiều tiện ích tự động quét nội dung thư đến và tạo thành cơ sở dữ liệu thông tin liên hệ chi tiết dựa trên phần chữ ký email của bạn."
+    },
+    {
+      "id": "email:be-careful-with-auto-replies",
+      "order": 15,
+      "point": "Cẩn trọng với thư trả lời tự động",
+      "priority": "advanced",
+      "details": "Thư tự động báo vắng mặt (out-of-office) rất hữu ích để thông báo rằng bạn sẽ phản hồi chậm hơn bình thường, nhưng nhiều người lại vô tình tiết lộ quá nhiều thông tin, tạo cơ hội cho kẻ xấu thực hiện lừa đảo kỹ nghệ xã hội và tấn công có chủ đích."
+    },
+    {
+      "id": "email:choose-the-right-mail-protocol",
+      "order": 16,
+      "point": "Chọn giao thức email hiện đại và an toàn",
+      "priority": "advanced",
+      "details": "Không sử dụng các giao thức lỗi thời (thấp hơn IMAPv4 hoặc POPv3), vì chúng đều tồn tại các lỗ hổng đã biết và cơ chế bảo mật lạc hậu."
+    },
+    {
+      "id": "email:self-hosting",
+      "order": 17,
+      "point": "Cân nhắc kỹ trước khi tự vận hành máy chủ email",
+      "priority": "advanced",
+      "details": "Tự vận hành máy chủ email riêng (self-hosting) không được khuyến nghị cho người dùng phổ thông, vì việc cấu hình bảo mật đúng chuẩn rất quan trọng và đòi hỏi kiến thức chuyên sâu về mạng."
+    },
+    {
+      "id": "email:always-use-tls-ports",
+      "order": 18,
+      "point": "Luôn sử dụng cổng kết nối có mã hóa TLS",
+      "priority": "advanced",
+      "details": "Các giao thức POP3, IMAP và SMTP đều có sẵn tùy chọn mã hóa SSL/TLS trên các cổng TCP/IP tiêu chuẩn. Chúng dễ sử dụng và được hỗ trợ rộng rãi, nên hãy luôn dùng các cổng này thay cho cổng email truyền dữ liệu không mã hóa."
+    },
+    {
+      "id": "email:dns-availability",
+      "order": 19,
+      "point": "Đảm bảo tính sẵn sàng của DNS cho máy chủ email",
+      "priority": "advanced",
+      "details": "Với máy chủ email tự vận hành, để tránh sự cố DNS làm gián đoạn dịch vụ, hãy cấu hình ít nhất 2 bản ghi MX, kèm bản ghi MX dự phòng cấp hai và cấp ba nhằm tự động thay thế khi bản ghi MX chính gặp lỗi."
+    },
+    {
+      "id": "email:prevent-ddos-and-brute-force-attacks",
+      "order": 20,
+      "point": "Phòng chống tấn công DDoS và dò mật khẩu tự động",
+      "priority": "advanced",
+      "details": "Đối với máy chủ email tự vận hành (đặc biệt là SMTP), hãy giới hạn tổng số kết nối đồng thời và tốc độ kết nối tối đa để giảm thiểu tác động từ các cuộc tấn công tự động bằng bot."
+    },
+    {
+      "id": "email:maintain-ip-blacklist",
+      "order": 21,
+      "point": "Duy trì danh sách đen IP và bộ lọc liên kết rác",
+      "priority": "advanced",
+      "details": "Với máy chủ email tự vận hành, bạn có thể nâng cao khả năng lọc thư rác và tăng cường bảo mật bằng cách thường xuyên cập nhật danh sách đen IP cục bộ cùng các danh sách chặn URI thư rác theo thời gian thực để lọc bỏ các đường link độc hại."
+    }
+  ]
+}

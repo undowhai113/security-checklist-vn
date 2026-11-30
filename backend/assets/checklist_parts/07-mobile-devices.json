@@ -1,0 +1,185 @@
+{
+  "order": 7,
+  "slug": "mobile-devices",
+  "title": "Thiết bị di động",
+  "description": "Hạn chế theo dõi xâm phạm quyền riêng tư trên điện thoại và máy tính bảng",
+  "intro": "Điện thoại thông minh đã thay đổi rất nhiều mặt trong đời sống và đưa cả thế giới vào tầm tay chúng ta. Với nhiều người, đây là phương tiện chính để liên lạc, giải trí và tìm kiếm kiến thức. Tuy mang lại sự tiện lợi vượt bậc, phía sau màn hình ấy vẫn âm thầm diễn ra nhiều vấn đề đáng lo ngại.\nCông nghệ định vị có thể lần theo từng bước di chuyển của bạn, trong khi bạn gần như không kiểm soát được ai đang nắm dữ liệu đó. Thậm chí điện thoại còn có thể [theo dõi vị trí mà không cần GPS](https://gizmodo.com/how-to-track-a-cellphone-without-gps-or-consent-1821125371). Nhiều báo cáo suốt những năm qua đã chỉ ra cách [micro trên điện thoại có thể nghe lén](https://www.independent.co.uk/life-style/gadgets-and-tech/news/smartphone-apps-listening-privacy-alphonso-shazam-advertising-pool-3d-honey-quest-a8139451.html) và [camera có thể ghi hình bạn](https://www.businessinsider.com/hackers-governments-smartphone-iphone-camera-wikileaks-cybersecurity-hack-privacy-webcam-2017-6) mà bạn hoàn toàn không hay biết hay đồng ý. Bên cạnh đó còn là nguy cơ từ ứng dụng độc hại, thiết bị thiếu bản vá bảo mật và các cửa hậu (backdoor) tiềm ẩn.\nQuá trình dùng điện thoại tạo ra một lượng dữ liệu khổng lồ về bạn, từ những thông tin bạn chủ động chia sẻ cho đến dữ liệu âm thầm sinh ra qua từng thao tác. Thật đáng giật mình khi biết Google, Microsoft, Apple hay Facebook hiểu rõ về chúng ta đến mức nào, đôi khi còn rõ hơn cả người thân trong gia đình. Rất khó lường trước dữ liệu của bạn sẽ tiết lộ điều gì, nhất là khi được ghép nối với các nguồn dữ liệu khác.\nNguồn dữ liệu này được khai thác cho [nhiều mục đích hơn hẳn quảng cáo thông thường](https://web.archive.org/web/20200517142152/https://internethealthreport.org/2018/the-good-the-bad-and-the-ugly-sides-of-data-tracking/). Thường xuyên hơn, chúng được dùng để chấm điểm, đánh giá cá nhân trong lĩnh vực tài chính, bảo hiểm và tuyển dụng. Quảng cáo nhắm mục tiêu thậm chí còn có thể bị lợi dụng để giám sát chi tiết từng cá nhân (xem thêm [ADINT](https://adint.cs.washington.edu)).\nNgày càng nhiều người lo ngại về cách [chính phủ thu thập và sử dụng dữ liệu điện thoại](https://www.statista.com/statistics/373916/global-opinion-online-monitoring-government/), và điều đó hoàn toàn có cơ sở. Các cơ quan chức năng thường xuyên [yêu cầu dữ liệu người dùng từ Google](https://www.statista.com/statistics/273501/global-data-requests-from-google-by-federal-agencies-and-governments/), [Facebook](https://www.statista.com/statistics/287845/global-data-requests-from-facebook-by-federal-agencies-and-governments/), Apple, Microsoft, Amazon và nhiều hãng công nghệ khác. Đôi khi các yêu cầu được gửi hàng loạt để thu thập thông tin chi tiết của toàn bộ người dùng trong một khu vực địa lý nhất định, [ảnh hưởng đến cả những người hoàn toàn vô tội](https://www.nytimes.com/interactive/2019/04/13/us/google-location-tracking-police.html). Đó là chưa kể toàn bộ lưu lượng internet mà các cơ quan tình báo trên thế giới có thể tiếp cận gần như không gặp trở ngại.",
+  "icon": "mobile",
+  "softwareLinks": [
+    {
+      "title": "Ứng dụng di động bảo mật và riêng tư",
+      "url": "https://github.com/Lissy93/awesome-privacy#mobile-apps"
+    },
+    {
+      "title": "Ứng dụng nhắn tin mã hóa",
+      "url": "https://github.com/Lissy93/awesome-privacy#encrypted-messaging"
+    },
+    {
+      "title": "Hệ điều hành di động",
+      "url": "https://github.com/Lissy93/awesome-privacy#mobile-operating-systems"
+    }
+  ],
+  "checklist": [
+    {
+      "id": "mobile-devices:encrypt-your-device",
+      "order": 1,
+      "point": "Mã hóa thiết bị",
+      "priority": "essential",
+      "details": "Để bảo vệ dữ liệu trước nguy cơ bị truy cập trực tiếp, hãy bật tính năng mã hóa dữ liệu trên máy. Nhờ vậy, nếu điện thoại bị thất lạc hoặc mất cắp, kẻ xấu cũng không thể đọc được dữ liệu bên trong."
+    },
+    {
+      "id": "mobile-devices:turn-off-connectivity-features-that-aren-t-being",
+      "order": 2,
+      "point": "Tắt các kết nối không sử dụng",
+      "priority": "essential",
+      "details": "Khi không dùng Wi-Fi, Bluetooth, NFC hay các kết nối không dây khác, hãy tắt chúng đi. Có khá nhiều hình thức tấn công phổ biến lợi dụng chính những kết nối đang mở này."
+    },
+    {
+      "id": "mobile-devices:keep-app-count-to-a-minimum",
+      "order": 3,
+      "point": "Giữ số lượng ứng dụng ở mức tối thiểu",
+      "priority": "essential",
+      "details": "Gỡ bỏ những ứng dụng bạn không cần hoặc ít khi dùng tới. Nhiều ứng dụng vẫn âm thầm chạy nền, vừa làm chậm máy vừa liên tục thu thập dữ liệu của bạn."
+    },
+    {
+      "id": "mobile-devices:app-permissions",
+      "order": 4,
+      "point": "Kiểm soát quyền truy cập ứng dụng",
+      "priority": "essential",
+      "details": "Đừng cấp cho ứng dụng những quyền không thật sự cần thiết. Trên Android, bạn có thể dùng [Bouncer](https://awesome-privacy.xyz/security-tools/mobile-apps/bouncer) để cấp quyền tạm thời hoặc chỉ dùng một lần."
+    },
+    {
+      "id": "mobile-devices:only-install-apps-from-official-source",
+      "order": 5,
+      "point": "Chỉ cài đặt ứng dụng từ nguồn chính thống",
+      "priority": "essential",
+      "details": "Các ứng dụng trên Apple App Store và Google Play Store đều được quét kiểm tra và ký số xác thực, nhờ đó giảm đáng kể nguy cơ chứa mã độc."
+    },
+    {
+      "id": "mobile-devices:be-careful-of-phone-charging-threats",
+      "order": 6,
+      "point": "Cảnh giác rủi ro khi sạc pin nơi công cộng",
+      "priority": "optional",
+      "details": "Tấn công sạc lén (Juice Jacking) xảy ra khi kẻ gian lợi dụng trạm sạc công cộng có cổng USB bị can thiệp để cài mã độc vào điện thoại hoặc máy tính bảng của bạn."
+    },
+    {
+      "id": "mobile-devices:set-up-a-mobile-carrier-pin",
+      "order": 7,
+      "point": "Thiết lập mã PIN bảo vệ SIM với nhà mạng",
+      "priority": "essential",
+      "details": "Chiếm đoạt SIM (SIM hijacking) là chiêu trò kẻ gian chuyển số điện thoại của bạn sang SIM của chúng. Cách phòng tránh đơn giản nhất là đặt mã PIN bảo vệ tài khoản trực tiếp với nhà mạng di động."
+    },
+    {
+      "id": "mobile-devices:opt-out-of-caller-id-listings",
+      "order": 8,
+      "point": "Gỡ số điện thoại khỏi danh bạ nhận diện người gọi",
+      "priority": "optional",
+      "details": "Để bảo vệ thông tin cá nhân, bạn có thể yêu cầu gỡ số điện thoại của mình khỏi các ứng dụng nhận diện người gọi như TrueCaller, CallApp, SyncMe và Hiya."
+    },
+    {
+      "id": "mobile-devices:use-offline-maps",
+      "order": 9,
+      "point": "Sử dụng bản đồ ngoại tuyến",
+      "priority": "optional",
+      "details": "Cân nhắc dùng ứng dụng bản đồ ngoại tuyến như OsmAnd hoặc Organic Maps để giảm thiểu việc rò rỉ dữ liệu vị trí từ các ứng dụng bản đồ trực tuyến."
+    },
+    {
+      "id": "mobile-devices:opt-out-of-personalized-ads",
+      "order": 10,
+      "point": "Tắt quảng cáo cá nhân hóa",
+      "priority": "optional",
+      "details": "Bạn có thể giảm bớt phần nào lượng dữ liệu bị thu thập bằng cách tắt tùy chọn hiển thị quảng cáo cá nhân hóa trong cài đặt thiết bị."
+    },
+    {
+      "id": "mobile-devices:erase-after-too-many-login-attempts",
+      "order": 11,
+      "point": "Tự động xóa dữ liệu khi nhập sai mật khẩu quá nhiều lần",
+      "priority": "optional",
+      "details": "Để ngăn kẻ xấu dò mã PIN bằng cách thử liên tục, hãy cài đặt thiết bị tự động xóa toàn bộ dữ liệu nếu đăng nhập sai vượt quá số lần cho phép."
+    },
+    {
+      "id": "mobile-devices:monitor-trackers",
+      "order": 12,
+      "point": "Kiểm tra trình theo dõi trong ứng dụng",
+      "priority": "optional",
+      "details": "[εxodus](https://awesome-privacy.xyz/security-tools/online-tools/εxodus) là dịch vụ rất hữu ích giúp bạn tra cứu bất kỳ ứng dụng nào để xem bên trong có nhúng những trình theo dõi (tracker) nào."
+    },
+    {
+      "id": "mobile-devices:use-a-mobile-firewall",
+      "order": 13,
+      "point": "Sử dụng tường lửa trên di động",
+      "priority": "optional",
+      "details": "Để ngăn các ứng dụng âm thầm gửi dữ liệu riêng tư nhạy cảm ra ngoài, bạn có thể cài đặt một ứng dụng tường lửa trên điện thoại."
+    },
+    {
+      "id": "mobile-devices:reduce-background-activity",
+      "order": 14,
+      "point": "Hạn chế hoạt động chạy nền",
+      "priority": "optional",
+      "details": "Trên Android, công cụ SuperFreeze cho phép đóng băng hoàn toàn mọi hoạt động chạy nền của từng ứng dụng riêng biệt."
+    },
+    {
+      "id": "mobile-devices:sandbox-mobile-apps",
+      "order": 15,
+      "point": "Cách ly ứng dụng trong môi trường riêng (Sandbox)",
+      "priority": "optional",
+      "details": "Ngăn các ứng dụng đòi quá nhiều quyền tiếp cận dữ liệu cá nhân của bạn bằng [Island](https://awesome-privacy.xyz/security-tools/mobile-apps/island), một môi trường cách ly (sandbox) riêng biệt."
+    },
+    {
+      "id": "mobile-devices:tor-traffic",
+      "order": 16,
+      "point": "Định tuyến lưu lượng qua mạng Tor",
+      "priority": "advanced",
+      "details": "[Orbot](https://awesome-privacy.xyz/security-tools/mobile-apps/orbot) cung cấp kết nối Tor trên toàn hệ thống, giúp bạn tránh bị giám sát và giảm rủi ro khi dùng Wi-Fi công cộng."
+    },
+    {
+      "id": "mobile-devices:avoid-custom-virtual-keyboards",
+      "order": 17,
+      "point": "Tránh dùng bàn phím ảo của bên thứ ba",
+      "priority": "optional",
+      "details": "Bạn nên sử dụng bàn phím mặc định có sẵn trên thiết bị. Nếu vẫn muốn cài bàn phím từ bên thứ ba, hãy chắc chắn đó là ứng dụng uy tín."
+    },
+    {
+      "id": "mobile-devices:restart-device-regularly",
+      "order": 18,
+      "point": "Khởi động lại thiết bị định kỳ",
+      "priority": "optional",
+      "details": "Khởi động lại điện thoại ít nhất mỗi tuần một lần giúp xóa trạng thái ứng dụng lưu tạm trong bộ nhớ và giúp máy chạy mượt mà hơn."
+    },
+    {
+      "id": "mobile-devices:avoid-sms",
+      "order": 19,
+      "point": "Hạn chế dùng tin nhắn SMS",
+      "priority": "optional",
+      "details": "Không nên dùng SMS để nhận mã 2FA hoặc trao đổi thông tin; thay vào đó hãy dùng ứng dụng nhắn tin mã hóa như [Signal](https://awesome-privacy.xyz/communication/encrypted-messaging/signal)."
+    },
+    {
+      "id": "mobile-devices:keep-your-number-private",
+      "order": 20,
+      "point": "Giữ bí mật số điện thoại chính",
+      "priority": "optional",
+      "details": "[MySudo](https://awesome-privacy.xyz/finance/virtual-credit-cards/mysudo) cho phép bạn tạo và sử dụng nhiều số điện thoại ảo cho từng người hoặc nhóm liên hệ khác nhau. Đây là cách rất hiệu quả để tách biệt thông tin cá nhân."
+    },
+    {
+      "id": "mobile-devices:watch-out-for-stalkerware",
+      "order": 21,
+      "point": "Cảnh giác với phần mềm theo dõi (Stalkerware)",
+      "priority": "optional",
+      "details": "Stalkerware là loại mã độc theo dõi thường bị chính người quen cài trực tiếp vào thiết bị của bạn. Cách loại bỏ triệt để nhất là khôi phục cài đặt gốc (factory reset)."
+    },
+    {
+      "id": "mobile-devices:favor-the-browser-over-dedicated-app",
+      "order": 22,
+      "point": "Ưu tiên dùng trình duyệt thay vì cài ứng dụng riêng",
+      "priority": "optional",
+      "details": "Khi có thể, hãy dùng trình duyệt an toàn để truy cập các trang web thay vì cài đặt ứng dụng riêng cho từng dịch vụ."
+    },
+    {
+      "id": "mobile-devices:consider-running-a-custom-rom-android",
+      "order": 23,
+      "point": "Cân nhắc dùng ROM tùy chỉnh bảo mật (Android)",
+      "priority": "advanced",
+      "details": "Nếu lo ngại hãng sản xuất điện thoại thu thập quá nhiều thông tin cá nhân, bạn có thể cân nhắc cài đặt một bản ROM tùy chỉnh (custom ROM) chú trọng quyền riêng tư."
+    }
+  ]
+}

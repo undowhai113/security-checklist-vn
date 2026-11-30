@@ -1,0 +1,106 @@
+{
+  "order": 9,
+  "slug": "personal-finance",
+  "title": "Tài chính cá nhân",
+  "description": "Bảo vệ tiền bạc, tài khoản tài chính và các giao dịch của bạn",
+  "intro": "Gian lận thẻ tín dụng là hình thức đánh cắp danh tính phổ biến nhất (riêng tại Mỹ năm 2017 đã ghi nhận [133.015 vụ báo cáo](https://www.experian.com/blogs/ask-experian/identity-theft-statistics/)), gây thiệt hại 905 triệu USD, tăng 26% so với năm trước đó. Mức thiệt hại trung vị của mỗi nạn nhân trong năm 2017 là 429 USD. Vì vậy, áp dụng những bước phòng vệ cơ bản ngay từ đầu là rất cần thiết để không trở thành nạn nhân.\nLưu ý về thẻ tín dụng: Thẻ tín dụng có sẵn các công nghệ giúp phát hiện và chặn một số giao dịch gian lận. Để làm được điều này, các đơn vị xử lý thanh toán lớn thu thập lượng dữ liệu khổng lồ từ chủ thẻ nhằm nắm rõ thói quen chi tiêu của từng người. Dữ liệu này giúp phát hiện gian lận, nhưng đồng thời cũng bị bán lại cho các bên môi giới dữ liệu khác. Nói cách khác, thẻ tín dụng khá tốt về mặt an toàn giao dịch, nhưng lại rất kém về quyền riêng tư dữ liệu.",
+  "icon": "finance",
+  "softwareLinks": [
+    {
+      "title": "Thẻ tín dụng ảo",
+      "url": "https://github.com/Lissy93/awesome-privacy#virtual-credit-cards"
+    },
+    {
+      "title": "Tiền mã hóa",
+      "url": "https://github.com/Lissy93/awesome-privacy#cryptocurrencies"
+    },
+    {
+      "title": "Ví tiền mã hóa",
+      "url": "https://github.com/Lissy93/awesome-privacy#crypto-wallets"
+    },
+    {
+      "title": "Sàn giao dịch tiền mã hóa",
+      "url": "https://github.com/Lissy93/awesome-privacy#crypto-exchanges"
+    },
+    {
+      "title": "Phương thức thanh toán khác",
+      "url": "https://github.com/Lissy93/awesome-privacy#other-payment-methods"
+    },
+    {
+      "title": "Công cụ quản lý chi tiêu",
+      "url": "https://github.com/Lissy93/awesome-privacy#budgeting-tools"
+    }
+  ],
+  "checklist": [
+    {
+      "id": "personal-finance:sign-up-for-fraud-alerts-and-credit-monitoring",
+      "order": 1,
+      "point": "Đăng ký cảnh báo gian lận và theo dõi tín dụng",
+      "priority": "essential",
+      "details": "Bật cảnh báo gian lận và theo dõi lịch sử tín dụng qua Experian, TransUnion hoặc Equifax (cũng như bật thông báo biến động giao dịch của ngân hàng) để kịp thời phát hiện hoạt động đáng ngờ."
+    },
+    {
+      "id": "personal-finance:apply-a-credit-freeze",
+      "order": 2,
+      "point": "Đóng băng hồ sơ tín dụng",
+      "priority": "essential",
+      "details": "Ngăn chặn các yêu cầu tra cứu tín dụng trái phép bằng cách đóng băng hồ sơ tín dụng qua Experian, TransUnion và Equifax (hoặc khóa tạm thẻ khi chưa có nhu cầu sử dụng)."
+    },
+    {
+      "id": "personal-finance:use-virtual-cards",
+      "order": 3,
+      "point": "Sử dụng thẻ ảo khi giao dịch trực tuyến",
+      "priority": "optional",
+      "details": "Dùng số thẻ ảo cho các giao dịch trên mạng để bảo vệ thông tin ngân hàng thật. Các dịch vụ như [Privacy.com](https://awesome-privacy.xyz/finance/virtual-credit-cards/privacy.com) và [MySudo](https://awesome-privacy.xyz/finance/virtual-credit-cards/mysudo) đều cung cấp tính năng này."
+    },
+    {
+      "id": "personal-finance:use-cash-for-local-transactions",
+      "order": 4,
+      "point": "Dùng tiền mặt cho các giao dịch hằng ngày",
+      "priority": "optional",
+      "details": "Thanh toán bằng [tiền mặt](https://awesome-privacy.xyz/finance/other-payment-methods/cash) khi mua sắm trực tiếp hằng ngày để tránh bị các tổ chức tài chính lập hồ sơ theo dõi thói quen chi tiêu."
+    },
+    {
+      "id": "personal-finance:use-cryptocurrency-for-online-transactions",
+      "order": 5,
+      "point": "Sử dụng tiền mã hóa cho giao dịch trực tuyến",
+      "priority": "advanced",
+      "details": "Hầu hết tiền mã hóa như Bitcoin đều ghi lại mọi giao dịch trên sổ cái công khai, còn các sàn giao dịch lại gắn lịch sử mua bán với danh tính thật của bạn. Các đồng tiền chú trọng quyền riêng tư như [Monero](https://awesome-privacy.xyz/finance/cryptocurrencies/monero) giúp khắc phục vấn đề này, nhưng đòi hỏi thời gian tìm hiểu kỹ hơn."
+    },
+    {
+      "id": "personal-finance:store-crypto-securely",
+      "order": 6,
+      "point": "Lưu trữ tiền mã hóa an toàn",
+      "priority": "advanced",
+      "details": "Bảo vệ tiền mã hóa bằng cách tạo ví ngoại tuyến, dùng ví cứng như [Trezor](https://awesome-privacy.xyz/finance/crypto-wallets/trezor) hoặc [ColdCard](https://coldcard.com), hoặc cân nhắc các giải pháp lưu trữ cụm khóa dài hạn như [CryptoSteel](https://awesome-privacy.xyz/finance/crypto-wallets/cryptosteel)."
+    },
+    {
+      "id": "personal-finance:buy-crypto-anonymously",
+      "order": 7,
+      "point": "Mua tiền mã hóa ẩn danh",
+      "priority": "advanced",
+      "details": "Mua tiền mã hóa không gắn với danh tính cá nhân thông qua các nền tảng như [Bisq](https://awesome-privacy.xyz/finance/crypto-exchanges/bisq) hoặc máy ATM Bitcoin."
+    },
+    {
+      "id": "personal-finance:tumble-mix-coins",
+      "order": 8,
+      "point": "Trộn giao dịch tiền mã hóa",
+      "priority": "advanced",
+      "details": "Sử dụng công cụ trộn Bitcoin (mixer) hoặc CoinJoin trước khi quy đổi Bitcoin sang tiền pháp định để xóa mờ dấu vết giao dịch."
+    },
+    {
+      "id": "personal-finance:use-an-alias-details-for-online-shopping",
+      "order": 9,
+      "point": "Dùng thông tin bí danh khi mua sắm trực tuyến",
+      "priority": "advanced",
+      "details": "Khi mua hàng trên mạng, hãy cân nhắc sử dụng thông tin bí danh, địa chỉ email chuyển tiếp, số điện thoại VoIP và phương thức giao nhận riêng tư để bảo vệ danh tính thật."
+    },
+    {
+      "id": "personal-finance:use-alternate-delivery-address",
+      "order": 10,
+      "point": "Sử dụng địa chỉ nhận hàng thay thế",
+      "priority": "advanced",
+      "details": "Chọn giao hàng đến các địa chỉ không gắn trực tiếp với nhà riêng như hộp thư bưu điện (PO Box), địa chỉ chuyển tiếp hoặc điểm nhận hàng gần nhà để tránh lộ thông tin cá nhân."
+    }
+  ]
+}

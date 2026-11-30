@@ -1,0 +1,13 @@
+services:
+  security-checklist-vn:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: security-checklist-vn
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "${HOST_BIND_IP:-127.0.0.1}:${HOST_BIND_PORT:-8000}:8000"
+    volumes:
+      - ./data:/app/data

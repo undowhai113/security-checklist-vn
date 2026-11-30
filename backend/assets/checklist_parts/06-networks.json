@@ -1,0 +1,205 @@
+{
+  "order": 6,
+  "slug": "networks",
+  "title": "Mạng & Wi-Fi",
+  "description": "Bảo vệ lưu lượng kết nối mạng của bạn",
+  "intro": "Mục này hướng dẫn cách kết nối thiết bị của bạn vào internet một cách an toàn, bao gồm việc cấu hình bộ phát Wi-Fi (router) và thiết lập mạng riêng ảo (VPN).",
+  "icon": "network",
+  "softwareLinks": [
+    {
+      "title": "Mạng riêng ảo (VPN)",
+      "url": "https://github.com/Lissy93/awesome-privacy#virtual-private-networks"
+    },
+    {
+      "title": "Mạng trộn ẩn danh (Mix Networks)",
+      "url": "https://github.com/Lissy93/awesome-privacy#mix-networks"
+    },
+    {
+      "title": "Firmware cho bộ phát Wi-Fi (Router)",
+      "url": "https://github.com/Lissy93/awesome-privacy#router-firmware"
+    },
+    {
+      "title": "Proxy mã nguồn mở",
+      "url": "https://github.com/Lissy93/awesome-privacy#proxies"
+    },
+    {
+      "title": "Nhà cung cấp DNS bảo mật",
+      "url": "https://github.com/Lissy93/awesome-privacy#dns"
+    },
+    {
+      "title": "Tường lửa (Firewall)",
+      "url": "https://github.com/Lissy93/awesome-privacy#firewalls"
+    },
+    {
+      "title": "Công cụ phân tích mạng",
+      "url": "https://github.com/Lissy93/awesome-privacy#network-analysis"
+    },
+    {
+      "title": "Công cụ bảo mật mạng tự vận hành (Self-Hosted)",
+      "url": "https://github.com/Lissy93/awesome-privacy#self-hosted-network-security"
+    }
+  ],
+  "checklist": [
+    {
+      "id": "networks:use-a-vpn",
+      "order": 1,
+      "point": "Sử dụng VPN uy tín",
+      "priority": "essential",
+      "details": "Hãy dùng một dịch vụ VPN trả phí đáng tin cậy. VPN giúp ngăn các trang web bạn truy cập ghi lại địa chỉ IP thật, giảm lượng dữ liệu nhà mạng (ISP) có thể thu thập và tăng cường bảo vệ khi dùng Wi-Fi công cộng."
+    },
+    {
+      "id": "networks:change-your-router-password",
+      "order": 2,
+      "point": "Đổi mật khẩu quản trị router",
+      "priority": "essential",
+      "details": "Ngay sau khi mua hoặc lắp router mới, hãy đổi mật khẩu mặc định. Mật khẩu mặc định của router thường bị công khai trên mạng, khiến bất kỳ ai ở gần cũng có thể kết nối hoặc chiếm quyền truy cập."
+    },
+    {
+      "id": "networks:use-wpa2-and-a-strong-password",
+      "order": 3,
+      "point": "Dùng chuẩn mã hóa WPA2/WPA3 và mật khẩu mạnh",
+      "priority": "essential",
+      "details": "Có nhiều giao thức xác thực khác nhau khi kết nối Wi-Fi. Hiện nay, các lựa chọn an toàn nhất là WPA2 và WPA3 (trên các dòng router đời mới)."
+    },
+    {
+      "id": "networks:keep-router-firmware-up-to-date",
+      "order": 4,
+      "point": "Cập nhật firmware router thường xuyên",
+      "priority": "essential",
+      "details": "Nhà sản xuất phát hành các bản cập nhật firmware để vá lỗ hổng bảo mật, bổ sung tiêu chuẩn mới và đôi khi thêm tính năng hoặc cải thiện hiệu năng cho router của bạn."
+    },
+    {
+      "id": "networks:implement-a-network-wide-vpn",
+      "order": 5,
+      "point": "Triển khai VPN cho toàn bộ mạng gia đình",
+      "priority": "optional",
+      "details": "Nếu bạn cấu hình VPN trực tiếp trên router, tường lửa hoặc máy chủ tại nhà, lưu lượng từ mọi thiết bị trong mạng sẽ được mã hóa và đi qua VPN mà không cần cài ứng dụng VPN riêng trên từng thiết bị."
+    },
+    {
+      "id": "networks:protect-against-dns-leaks",
+      "order": 6,
+      "point": "Phòng chống rò rỉ DNS",
+      "priority": "optional",
+      "details": "Khi dùng VPN, hãy đảm bảo các truy vấn DNS của bạn đi qua VPN chứ không qua nhà mạng (ISP). Hầu hết ứng dụng VPN tốt đều bật sẵn tính năng này, nhưng bạn vẫn nên tự kiểm tra bằng [công cụ kiểm tra rò rỉ DNS](https://www.dnsleaktest.com)."
+    },
+    {
+      "id": "networks:use-a-secure-vpn-protocol",
+      "order": 7,
+      "point": "Sử dụng giao thức VPN an toàn",
+      "priority": "optional",
+      "details": "OpenVPN và WireGuard là những giao thức đường hầm mã nguồn mở, gọn nhẹ và bảo mật cao. Tránh dùng các giao thức cũ, kém an toàn như PPTP hoặc SSTP."
+    },
+    {
+      "id": "networks:secure-dns",
+      "order": 8,
+      "point": "Bảo mật DNS",
+      "priority": "optional",
+      "details": "Thiết lập DNS mã hóa trên thiết bị hoặc router để bảo vệ mọi ứng dụng chứ không chỉ riêng trình duyệt. Tham khảo [danh sách các nhà cung cấp và địa chỉ DNS](https://adguard-dns.io/kb/general/dns-providers/)."
+    },
+    {
+      "id": "networks:avoid-the-free-router-from-your-isp",
+      "order": 9,
+      "point": "Tránh dùng router miễn phí do nhà mạng cung cấp",
+      "priority": "optional",
+      "details": "Các thiết bị này thường được sản xuất giá rẻ hàng loạt tại Trung Quốc, dùng firmware độc quyền kém an toàn và không nhận được các bản cập nhật bảo mật thường xuyên."
+    },
+    {
+      "id": "networks:whitelist-mac-addresses",
+      "order": 10,
+      "point": "Lọc danh sách địa chỉ MAC được phép kết nối",
+      "priority": "optional",
+      "details": "Bạn có thể thiết lập danh sách cho phép (whitelist) địa chỉ MAC trong cài đặt router để chặn mọi thiết bị lạ tự động kết nối vào mạng, ngay cả khi họ biết mật khẩu Wi-Fi."
+    },
+    {
+      "id": "networks:change-the-router-s-local-ip-address",
+      "order": 11,
+      "point": "Đổi địa chỉ IP nội bộ mặc định của router",
+      "priority": "optional",
+      "details": "Mã độc chạy trong trình duyệt web có thể lợi dụng lỗ hổng kịch bản chéo trang (XSS) để truy cập vào các router có lỗ hổng thông qua địa chỉ IP nội bộ mặc định và tự ý thay đổi cấu hình thiết bị."
+    },
+    {
+      "id": "networks:don-t-reveal-personal-info-in-ssid",
+      "order": 12,
+      "point": "Không để lộ thông tin cá nhân trong tên Wi-Fi (SSID)",
+      "priority": "optional",
+      "details": "Hãy đổi tên mạng Wi-Fi sang một SSID không tiết lộ danh tính của bạn, không chứa số căn hộ hay địa chỉ nhà, và cũng không ghi rõ thương hiệu hay mã dòng thiết bị."
+    },
+    {
+      "id": "networks:opt-out-router-listings",
+      "order": 13,
+      "point": "Từ chối đưa tên Wi-Fi vào danh sách định vị công khai",
+      "priority": "optional",
+      "details": "Tên mạng Wi-Fi (SSID) thường xuyên bị quét, ghi nhận vị trí rồi công bố trên nhiều trang web khác nhau — điều này gây ra lo ngại nghiêm trọng về quyền riêng tư đối với nhiều người."
+    },
+    {
+      "id": "networks:disable-wps",
+      "order": 14,
+      "point": "Tắt tính năng WPS",
+      "priority": "optional",
+      "details": "WPS (Wi-Fi Protected Setup) giúp kết nối dễ dàng hơn mà không cần nhập mật khẩu Wi-Fi dài, nhưng tính năng này kéo theo hàng loạt lỗ hổng bảo mật nghiêm trọng."
+    },
+    {
+      "id": "networks:disable-upnp",
+      "order": 15,
+      "point": "Tắt tính năng UPnP",
+      "priority": "optional",
+      "details": "UPnP (Universal Plug and Play) cho phép ứng dụng tự động mở cổng (port forwarding) trên router, nhưng tính năng này có lịch sử lâu dài với rất nhiều lỗ hổng bảo mật nghiêm trọng."
+    },
+    {
+      "id": "networks:use-a-guest-network-for-guests",
+      "order": 16,
+      "point": "Dùng mạng Wi-Fi riêng cho khách",
+      "priority": "optional",
+      "details": "Không nên cấp quyền truy cập vào mạng Wi-Fi chính cho khách đến chơi, vì điều đó cho phép thiết bị của họ tương tác với các thiết bị khác trong mạng nội bộ của bạn."
+    },
+    {
+      "id": "networks:kill-unused-processes-and-services-on-your-route",
+      "order": 17,
+      "point": "Tắt các tiến trình và dịch vụ không dùng trên router",
+      "priority": "optional",
+      "details": "Các dịch vụ cung cấp quyền truy cập dòng lệnh như Telnet và SSH tuyệt đối không bao giờ được mở ra internet, và cũng nên tắt ngay cả trong mạng nội bộ trừ khi bạn thật sự cần sử dụng."
+    },
+    {
+      "id": "networks:don-t-have-open-ports",
+      "order": 18,
+      "point": "Không để mở các cổng mạng (port) không cần thiết",
+      "priority": "optional",
+      "details": "Hãy đóng mọi cổng đang mở trên router mà bạn không cần dùng. Các cổng mở tạo ra lối vào rất dễ dàng cho kẻ tấn công."
+    },
+    {
+      "id": "networks:disable-unused-remote-access-protocols",
+      "order": 19,
+      "point": "Tắt các giao thức truy cập từ xa không sử dụng",
+      "priority": "optional",
+      "details": "Khi các giao thức như PING, Telnet, SSH, UPnP và HNAP... được bật, chúng cho phép router của bạn bị dò quét và thăm dò từ bất kỳ đâu trên thế giới."
+    },
+    {
+      "id": "networks:disable-cloud-based-management",
+      "order": 20,
+      "point": "Tắt quản lý router qua đám mây",
+      "priority": "optional",
+      "details": "Bạn cần bảo vệ trang quản trị router hết sức cẩn thận, vì kẻ tấn công có thể gây ra thiệt hại nghiêm trọng nếu chiếm được quyền truy cập vào bảng điều khiển này."
+    },
+    {
+      "id": "networks:manage-range-correctly",
+      "order": 21,
+      "point": "Điều chỉnh phạm vi phát sóng Wi-Fi hợp lý",
+      "priority": "optional",
+      "details": "Nhiều người có thói quen bật công suất phát Wi-Fi lên mức tối đa, nhưng nếu bạn sống trong căn hộ nhỏ mà sóng Wi-Fi phủ tận sang bên kia đường thì bề mặt tấn công sẽ bị mở rộng không cần thiết."
+    },
+    {
+      "id": "networks:route-all-traffic-through-tor",
+      "order": 22,
+      "point": "Định tuyến toàn bộ lưu lượng mạng qua Tor",
+      "priority": "advanced",
+      "details": "VPN cũng có những điểm yếu riêng. Để tăng cường bảo mật và ẩn danh, bạn có thể định tuyến toàn bộ lưu lượng internet của mình qua mạng [Tor](https://awesome-privacy.xyz/networking/anonymity-networks/tor)."
+    },
+    {
+      "id": "networks:disable-wifi-on-all-devices",
+      "order": 23,
+      "point": "Tắt Wi-Fi trên mọi thiết bị",
+      "priority": "advanced",
+      "details": "Ngay cả khi kết nối vào một mạng Wi-Fi bảo mật, việc dùng Wi-Fi vẫn làm tăng bề mặt tấn công. Hãy tắt Wi-Fi tại nhà và kết nối từng thiết bị trực tiếp qua cáp mạng Ethernet."
+    }
+  ]
+}

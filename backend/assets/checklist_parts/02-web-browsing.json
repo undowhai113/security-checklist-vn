@@ -1,0 +1,301 @@
+{
+  "order": 2,
+  "slug": "web-browsing",
+  "title": "Duyệt web an toàn",
+  "description": "Hạn chế bị theo dõi, kiểm duyệt và thu thập dữ liệu khi lên mạng",
+  "intro": "Hầu hết trang web trên Internet đều dùng một hình thức theo dõi nào đó nhằm tìm hiểu thói quen và sở thích của người dùng. Nguồn dữ liệu này có thể cực kỳ chi tiết, nên mang lại giá trị rất lớn cho các tập đoàn, cơ quan giám sát lẫn kẻ đánh cắp tài sản trí tuệ. Các vụ rò rỉ dữ liệu cũng xảy ra thường xuyên, khiến việc lần ngược danh tính từ hoạt động duyệt web trở nên khá dễ dàng.\n\nCó hai cách theo dõi chính: theo trạng thái (dựa trên cookie) và không lưu trạng thái (dựa trên dấu vân tay trình duyệt - fingerprinting). Cookie là những tệp nhỏ lưu trên trình duyệt kèm một mã định danh riêng để nhận diện bạn. Trong khi đó, dấu vân tay trình duyệt nhận dạng và bám theo bạn cực kỳ chính xác trên mọi trang web bằng cách gom nhiều thông tin như phiên bản trình duyệt, hệ điều hành, độ phân giải màn hình, phông chữ, tiện ích cài đặt, múi giờ, ngôn ngữ và cả cấu hình phần cứng.\n\nMục này tổng hợp những bước cụ thể giúp bạn phòng tránh mối nguy trực tuyến, giảm bị theo dõi và bảo vệ quyền riêng tư tốt hơn.",
+  "icon": "browser",
+  "softwareLinks": [
+    {
+      "title": "Trình duyệt bảo vệ quyền riêng tư",
+      "url": "https://github.com/Lissy93/awesome-privacy#browsers"
+    },
+    {
+      "title": "Công cụ tìm kiếm riêng tư",
+      "url": "https://github.com/Lissy93/awesome-privacy#search-engines"
+    },
+    {
+      "title": "Tiện ích mở rộng trình duyệt",
+      "url": "https://github.com/Lissy93/awesome-privacy#browser-extensions"
+    },
+    {
+      "title": "Đồng bộ trình duyệt & dấu trang",
+      "url": "https://github.com/Lissy93/awesome-privacy#browser-sync"
+    }
+  ],
+  "checklist": [
+    {
+      "id": "web-browsing:block-ads",
+      "order": 1,
+      "point": "Chặn quảng cáo",
+      "priority": "essential",
+      "details": "Dùng trình chặn quảng cáo giúp bảo vệ quyền riêng tư tốt hơn bằng cách ngăn các trình theo dõi ẩn trong quảng cáo. [uBlock Origin](https://awesome-privacy.xyz/networking/ad-blockers/ublock-origin) là tiện ích mã nguồn mở rất hiệu quả do Raymond Hill phát triển. Quảng cáo từ bên thứ ba trên trang web có thể theo dõi thói quen, thu thập thông tin cá nhân để đem bán hoặc hiển thị quảng cáo nhắm mục tiêu, thậm chí một số quảng cáo còn là giả mạo hoặc chứa mã độc. Chặn quảng cáo cũng giúp trang tải nhanh hơn, tiết kiệm dung lượng mạng và gọn mắt hơn."
+    },
+    {
+      "id": "web-browsing:ensure-website-is-legitimate",
+      "order": 2,
+      "point": "Kiểm tra tính xác thực của trang web",
+      "priority": "essential",
+      "details": "Nghe có vẻ hiển nhiên, nhưng trước khi đăng nhập bất kỳ tài khoản trực tuyến nào, hãy luôn kiểm tra kỹ địa chỉ URL xem có chính xác không. Bạn nên lưu các trang hay dùng vào dấu trang (bookmarks) để truy cập nhanh và tránh gõ nhầm. Khi vào một trang web lạ, hãy chú ý các dấu hiệu bất thường như cảnh báo từ trình duyệt, tự động chuyển hướng, nội dung rác hay cửa sổ bật lên (pop-up) dày đặc. Nếu chưa yên tâm, bạn có thể kiểm tra trang web bằng các công cụ như [Virus Total](https://awesome-privacy.xyz/security-tools/online-tools/virus-total), [IsLegitSite](https://www.islegitsite.com) hoặc [Google Safe Browsing Status](https://transparencyreport.google.com/safe-browsing/search)."
+    },
+    {
+      "id": "web-browsing:watch-out-for-browser-malware",
+      "order": 3,
+      "point": "Cảnh giác với mã độc trình duyệt",
+      "priority": "essential",
+      "details": "Máy tính hoặc trình duyệt có thể bị lây nhiễm phần mềm gián điệp, mã đào tiền ảo, công cụ chiếm quyền trình duyệt, chuyển hướng độc hại hoặc phần mềm quảng cáo. Bạn thường có thể tự bảo vệ bằng cách bỏ qua các cửa sổ pop-up, cẩn trọng trước khi nhấp vào đường link và không cố truy cập khi trình duyệt cảnh báo trang nguy hiểm. Các dấu hiệu phổ biến cho thấy trình duyệt đã nhiễm mã độc gồm: công cụ tìm kiếm mặc định hoặc trang chủ tự bị thay đổi, xuất hiện thanh công cụ, tiện ích hay biểu tượng lạ, quảng cáo tăng đột biến, hay gặp lỗi và tải trang chậm hơn hẳn bình thường. Bạn có thể đọc thêm các bài viết từ Heimdal về [dấu hiệu nhiễm mã độc trình duyệt](https://heimdalsecurity.com/blog/warning-signs-operating-system-infected-malware), [cách trình duyệt bị lây nhiễm](https://heimdalsecurity.com/blog/practical-online-protection-where-malware-hides) và [cách gỡ bỏ mã độc](https://heimdalsecurity.com/blog/malware-removal)."
+    },
+    {
+      "id": "web-browsing:use-a-privacy-respecting-browser",
+      "order": 4,
+      "point": "Dùng trình duyệt tôn trọng quyền riêng tư",
+      "priority": "essential",
+      "details": "[Firefox](https://awesome-privacy.xyz/essentials/browsers/firefox) (có tinh chỉnh thêm một chút) và [Brave](https://awesome-privacy.xyz/essentials/browsers/brave-browser) là hai trình duyệt an toàn và tôn trọng quyền riêng tư. Cả hai đều chạy nhanh, mã nguồn mở, dễ dùng và có mặt trên mọi hệ điều hành phổ biến. Vì trình duyệt có quyền tiếp cận mọi thứ bạn làm trên mạng, nếu có thể hãy tránh dùng Google Chrome, Edge và Safari, bởi khi không cấu hình lại, cả ba đều thu thập dữ liệu sử dụng, gửi thông tin về máy chủ và cho phép theo dõi sâu. Với Firefox, bạn nên tinh chỉnh thêm để đạt mức bảo mật tối ưu, ví dụ áp dụng cấu hình user.js của [arkenfox](https://github.com/arkenfox/user.js/wiki) hoặc [12byte](https://web.archive.org/web/20260706224556/https://12bytes.org/firefox-configuration-guide-for-privacy-freaks-and-performance-buffs/). Xem thêm: [Trình duyệt bảo vệ quyền riêng tư](https://github.com/Lissy93/awesome-privacy#browsers)."
+    },
+    {
+      "id": "web-browsing:use-a-private-search-engine",
+      "order": 5,
+      "point": "Dùng công cụ tìm kiếm riêng tư",
+      "priority": "essential",
+      "details": "Sử dụng công cụ tìm kiếm không theo dõi sẽ giảm nguy cơ các từ khóa tìm kiếm của bạn bị lưu lại hoặc dùng gây bất lợi cho bạn. Hãy cân nhắc [DuckDuckGo](https://awesome-privacy.xyz/essentials/search-engines/duckduckgo) hoặc [Qwant](https://www.qwant.com). Google áp dụng nhiều chính sách theo dõi [rất xâm phạm quyền riêng tư](https://hackernoon.com/data-privacy-concerns-with-google-b946f2b7afea) và từng có tiền lệ hiển thị [kết quả tìm kiếm thiên vị](https://www.businessinsider.com/evidence-that-google-search-results-are-biased-2014-10). Vì vậy, Google cũng như Bing, Baidu, Yahoo và Yandex đều không phù hợp nếu bạn muốn bảo vệ sự riêng tư. Bạn nên đổi [công cụ tìm kiếm mặc định của trình duyệt](https://duckduckgo.com/install) sang một lựa chọn tôn trọng quyền riêng tư."
+    },
+    {
+      "id": "web-browsing:remove-unnecessary-browser-addons",
+      "order": 6,
+      "point": "Gỡ bỏ các tiện ích trình duyệt không cần thiết",
+      "priority": "essential",
+      "details": "Tiện ích mở rộng (extensions) có thể xem, ghi lại hoặc sửa đổi mọi hoạt động của bạn trên trình duyệt, và một số tiện ích trông vô hại thực chất lại mang ý đồ xấu. Ngoài ra, các trang web có thể phát hiện bạn đang cài những tiện ích nào để bổ sung vào dấu vân tay trình duyệt, giúp định danh và theo dõi bạn chính xác hơn. Cả kho tiện ích của [Firefox](https://awesome-privacy.xyz/essentials/browsers/firefox) lẫn Chrome đều cho phép kiểm tra quyền truy cập mà tiện ích yêu cầu trước khi cài. Hãy đọc kỹ đánh giá, chỉ cài những tiện ích thực sự cần thiết và gỡ bỏ những cái đã lâu không dùng."
+    },
+    {
+      "id": "web-browsing:keep-browser-up-to-date",
+      "order": 7,
+      "point": "Luôn cập nhật trình duyệt lên phiên bản mới nhất",
+      "priority": "essential",
+      "details": "Các lỗ hổng trình duyệt liên tục được [phát hiện](https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=browser) và vá lỗi, nên việc cập nhật thường xuyên rất quan trọng để tránh bị khai thác lỗ hổng zero-day. Bạn có thể [kiểm tra phiên bản trình duyệt đang dùng tại đây](https://www.whatismybrowser.com/) hoặc làm theo [hướng dẫn cập nhật này](https://www.whatismybrowser.com/guides/how-to-update-your-browser/). Một số trình duyệt cũng sẽ tự động cập nhật lên bản ổn định mới nhất."
+    },
+    {
+      "id": "web-browsing:check-for-https",
+      "order": 8,
+      "point": "Kiểm tra kết nối HTTPS",
+      "priority": "essential",
+      "details": "Nếu bạn nhập thông tin trên trang web không dùng HTTPS, dữ liệu sẽ truyền đi ở dạng không mã hóa và bất kỳ ai chặn bắt được đường truyền đều có thể đọc thấy. Tuyệt đối không nhập dữ liệu vào trang không có HTTPS, nhưng cũng đừng thấy biểu tượng ổ khóa xanh mà chủ quan: có chứng chỉ SSL không đồng nghĩa trang web đó uy tín hay an toàn. Trước đây có tiện ích [HTTPS-Everywhere](https://www.eff.org/https-everywhere) (do [EFF](https://www.eff.org/) phát triển) giúp tự động bật HTTPS, nhưng tiện ích này đã ngừng hỗ trợ từ năm 2022. Trong [thông báo của mình](https://www.eff.org/), EFF cho biết hầu hết trình duyệt hiện nay đã tích hợp sẵn tính năng này, kèm hướng dẫn bật chế độ bảo vệ HTTPS cho [Firefox](https://awesome-privacy.xyz/essentials/browsers/firefox), Chrome, Edge và Safari."
+    },
+    {
+      "id": "web-browsing:use-dns-over-https",
+      "order": 9,
+      "point": "Sử dụng DNS-over-HTTPS (DoH)",
+      "priority": "essential",
+      "details": "DNS truyền thống gửi các truy vấn dưới dạng văn bản không mã hóa nên ai trên đường mạng cũng có thể nhìn thấy, dễ bị nghe lén hoặc chỉnh sửa qua tấn công trung gian (man-in-the-middle). Ngược lại, DNS-over-HTTPS phân giải tên miền qua giao thức HTTPS, tức là dữ liệu giữa bạn và máy chủ DNS được mã hóa hoàn toàn. DNS-over-TLS cũng có hiệu quả tương tự. Các nhà cung cấp phổ biến gồm [1.1.1.1](https://awesome-privacy.xyz/security-tools/mobile-apps/1.1.1.1) của [Cloudflare](https://awesome-privacy.xyz/networking/dns-providers/cloudflare), [Quad9](https://quad9.net) và [AdGuard DNS](https://awesome-privacy.xyz/networking/dns-providers/adguard), hoặc bạn có thể [so sánh các nhà cung cấp DNS](https://awesome-privacy.xyz/networking/dns-providers). Tính năng này bật rất dễ ngay trong cài đặt trình duyệt. Lưu ý nhỏ là DoH cũng có nhược điểm riêng, chủ yếu là có thể vô hiệu hóa một số bộ lọc web."
+    },
+    {
+      "id": "web-browsing:compartmentalise-your-browsing",
+      "order": 10,
+      "point": "Tách biệt các nhóm hoạt động duyệt web",
+      "priority": "essential",
+      "details": "Phân tách các mục đích duyệt web rất quan trọng để hạn chế dữ liệu của bạn bị gộp chung vào một hồ sơ. Ví dụ, dùng hồ sơ riêng cho công việc, đọc tin thông thường, mạng xã hội và mua sắm trực tuyến sẽ giảm số lượng mối liên hệ mà các công ty môi giới dữ liệu có thể ghép lại về bạn. Một cách rất gọn là dùng [Firefox Containers](https://awesome-privacy.xyz/security-tools/browser-extensions/firefox-multi-account-containers), tiện ích được tạo ra đúng cho mục đích này. Ngoài ra, bạn cũng có thể dùng các trình duyệt khác nhau cho từng nhóm việc (như [Brave](https://awesome-privacy.xyz/essentials/browsers/brave-browser), [Firefox](https://awesome-privacy.xyz/essentials/browsers/firefox), [Tor](https://awesome-privacy.xyz/networking/anonymity-networks/tor)...)."
+    },
+    {
+      "id": "web-browsing:use-incognito",
+      "order": 11,
+      "point": "Dùng chế độ ẩn danh khi cần",
+      "priority": "essential",
+      "details": "Khi dùng máy tính của người khác, hãy luôn bật cửa sổ riêng tư/ẩn danh. Chế độ này ngăn trình duyệt lưu lại lịch sử truy cập, cookie và một số dữ liệu phiên làm việc, nhưng lưu ý nó không thể ẩn danh hoàn toàn và bạn vẫn có thể bị theo dõi trên mạng."
+    },
+    {
+      "id": "web-browsing:understand-your-browser-fingerprint",
+      "order": 12,
+      "point": "Hiểu rõ dấu vân tay trình duyệt của bạn",
+      "priority": "essential",
+      "details": "Dấu vân tay trình duyệt (Browser Fingerprinting) là kỹ thuật theo dõi cực kỳ chính xác, giúp trang web nhận diện bạn dựa trên thông tin cấu hình thiết bị và trình duyệt. Bạn có thể kiểm tra dấu vân tay của mình tại amiunique.org. Mục tiêu là làm cho trình duyệt của bạn càng giống số đông (càng ít khác biệt) càng tốt."
+    },
+    {
+      "id": "web-browsing:manage-cookies",
+      "order": 13,
+      "point": "Quản lý và xóa cookie định kỳ",
+      "priority": "essential",
+      "details": "Xóa cookie thường xuyên giúp hạn chế các trang web bám theo hoạt động của bạn. Cookie cũng có thể chứa mã phiên đăng nhập (session token); nếu bị đánh cắp, kẻ xấu có thể truy cập thẳng tài khoản mà không cần mật khẩu. Vì vậy, bạn nên tạo thói quen dọn cookie định kỳ."
+    },
+    {
+      "id": "web-browsing:block-third-party-cookies",
+      "order": 14,
+      "point": "Chặn cookie của bên thứ ba",
+      "priority": "essential",
+      "details": "Cookie bên thứ ba được lưu lên thiết bị của bạn bởi một trang web khác chứ không phải trang bạn đang truy cập. Điều này gây rủi ro về quyền riêng tư vì một đơn vị thứ ba có thể thu thập dữ liệu phiên duyệt web của bạn. Firefox, Safari và Brave đã chặn mặc định; còn trên Chrome hoặc Edge, bạn hãy vào phần cài đặt quyền riêng tư để tắt chúng đi."
+    },
+    {
+      "id": "web-browsing:block-third-party-trackers",
+      "order": 15,
+      "point": "Chặn trình theo dõi của bên thứ ba",
+      "priority": "essential",
+      "details": "Chặn các trình theo dõi giúp ngăn trang web, mạng quảng cáo và công cụ phân tích âm thầm ghi lại hoạt động của bạn ở chế độ nền. [Privacy Badger](https://awesome-privacy.xyz/security-tools/browser-extensions/privacy-badger), [DuckDuckGo Privacy Essentials](https://awesome-privacy.xyz/security-tools/browser-extensions/privacy-essentials), [uBlock Origin](https://awesome-privacy.xyz/networking/ad-blockers/ublock-origin) và uMatrix (dành cho người dùng nâng cao) đều là những tiện ích mã nguồn mở chặn theo dõi rất hiệu quả và có sẵn trên các trình duyệt phổ biến."
+    },
+    {
+      "id": "web-browsing:beware-of-redirects",
+      "order": 16,
+      "point": "Cảnh giác với liên kết chuyển hướng",
+      "priority": "optional",
+      "details": "Dù nhiều liên kết chuyển hướng (redirect) hoàn toàn vô hại, một số dạng như chuyển hướng không kiểm duyệt lại thường bị lợi dụng trong tấn công lừa đảo để biến đường link độc hại trông có vẻ đáng tin. Nếu nghi ngờ một đường dẫn rút gọn hoặc chuyển hướng, bạn có thể kiểm tra đích đến thực sự của nó bằng công cụ như RedirectDetective."
+    },
+    {
+      "id": "web-browsing:do-not-sign-into-your-browser",
+      "order": 17,
+      "point": "Không đăng nhập tài khoản vào trình duyệt",
+      "priority": "optional",
+      "details": "Nhiều trình duyệt cho phép bạn đăng nhập để đồng bộ lịch sử, dấu trang và dữ liệu duyệt web giữa các thiết bị. Tuy nhiên, việc này tạo điều kiện cho nhà cung cấp thu thập thêm dữ liệu và mở rộng bề mặt tấn công, tạo thêm một con đường để kẻ xấu lấy cắp thông tin cá nhân của bạn."
+    },
+    {
+      "id": "web-browsing:disallow-prediction-services",
+      "order": 18,
+      "point": "Tắt dịch vụ gợi ý tìm kiếm và dự đoán URL",
+      "priority": "optional",
+      "details": "Một số trình duyệt bật sẵn tính năng gợi ý kết quả tìm kiếm trực tiếp hoặc tự động điền địa chỉ web. Khi bật, mọi ký tự bạn vừa gõ trên thanh địa chỉ sẽ lập tức được gửi về Google (hoặc công cụ tìm kiếm mặc định), ngay cả trước khi bạn nhấn Enter."
+    },
+    {
+      "id": "web-browsing:avoid-g-translate-for-webpages",
+      "order": 19,
+      "point": "Tránh dùng Google Dịch tích hợp cho trang web",
+      "priority": "optional",
+      "details": "Khi mở trang web bằng ngoại ngữ, trình duyệt có thể gợi ý cài tiện ích Google Translate. Hãy lưu ý rằng Google có thể thu thập toàn bộ nội dung trang (kể cả dữ liệu bạn gõ vào các ô nhập liệu) cùng thông tin người dùng hiện tại. Thay vào đó, hãy dùng một dịch vụ dịch thuật tách biệt, không liên kết trực tiếp với trình duyệt."
+    },
+    {
+      "id": "web-browsing:disable-web-notifications",
+      "order": 20,
+      "point": "Tắt thông báo đẩy từ trang web",
+      "priority": "optional",
+      "details": "Thông báo đẩy trên trình duyệt là chiêu thức phổ biến để kẻ lừa đảo dụ bạn bấm vào link độc hại, vì nguồn gửi thông báo rất dễ bị giả mạo. Hãy cảnh giác và tắt thông báo web trong cài đặt trình duyệt, hoặc chỉ cấp quyền cho những trang bạn thật sự tin tưởng."
+    },
+    {
+      "id": "web-browsing:disable-automatic-downloads",
+      "order": 21,
+      "point": "Tắt tính năng tự động tải tệp xuống",
+      "priority": "optional",
+      "details": "Tải tệp lén (drive-by download) là cách phổ biến để đưa tệp độc hại vào thiết bị của người dùng. Bạn có thể hạn chế rủi ro này bằng cách tắt chế độ tự động tải tệp trong trình duyệt và luôn đề phòng khi một trang web bất ngờ yêu cầu tải tệp xuống."
+    },
+    {
+      "id": "web-browsing:disallow-access-to-sensors",
+      "order": 22,
+      "point": "Chặn quyền truy cập cảm biến thiết bị",
+      "priority": "optional",
+      "details": "Các trang web trên di động có thể khai thác cảm biến của điện thoại mà không hỏi ý kiến bạn. Nếu bạn từng cấp quyền cảm biến cho trình duyệt một lần, mọi trang web mở bằng trình duyệt đó đều có thể dùng chúng mà không cần xin phép hay thông báo lại."
+    },
+    {
+      "id": "web-browsing:disallow-location",
+      "order": 23,
+      "point": "Tắt quyền truy cập vị trí",
+      "priority": "optional",
+      "details": "Dịch vụ vị trí cho phép trang web hỏi tọa độ thực tế của bạn để cải thiện trải nghiệm. Bạn nên tắt quyền này trong cài đặt trình duyệt, dù cần lưu ý rằng trang web vẫn có thể dùng các cách khác để ước lượng vị trí tương đối của bạn."
+    },
+    {
+      "id": "web-browsing:disallow-camera-microphone-access",
+      "order": 24,
+      "point": "Chặn quyền truy cập camera và micro",
+      "priority": "optional",
+      "details": "Kiểm tra cài đặt trình duyệt để chắc chắn không có trang web nào được cấp quyền dùng webcam hoặc micro trái ý muốn. Bạn cũng có thể cân nhắc dùng thêm phụ kiện che chắn vật lý như nắp che webcam và thiết bị chặn micro."
+    },
+    {
+      "id": "web-browsing:disable-browser-password-saves",
+      "order": 25,
+      "point": "Tắt tính năng lưu mật khẩu của trình duyệt",
+      "priority": "optional",
+      "details": "Đừng cho phép trình duyệt lưu tên đăng nhập và mật khẩu của bạn vì chúng có thể bị xem trộm hoặc truy xuất khá dễ dàng. Thay vào đó, hãy sử dụng một trình quản lý mật khẩu chuyên dụng."
+    },
+    {
+      "id": "web-browsing:disable-browser-autofill",
+      "order": 26,
+      "point": "Tắt tự động điền thông tin trên trình duyệt",
+      "priority": "optional",
+      "details": "Hãy tắt tính năng tự động điền (autofill) đối với mọi thông tin cá nhân hoặc nhạy cảm. Nếu trình duyệt bị xâm nhập theo bất kỳ cách nào, dữ liệu lưu sẵn này có thể bị đánh cắp. Thay vào đó, bạn có thể lưu chúng trong mục Ghi chú của trình quản lý mật khẩu."
+    },
+    {
+      "id": "web-browsing:protect-from-exfil-attack",
+      "order": 27,
+      "point": "Phòng chống tấn công trích xuất dữ liệu qua CSS",
+      "priority": "optional",
+      "details": "Tấn công CSS Exfiltrate là kỹ thuật có thể đánh cắp thông tin đăng nhập và dữ liệu nhạy cảm chỉ bằng mã CSS thuần. Bạn có thể phòng tránh bằng cách cài tiện ích [CSS Exfil Protection](https://github.com/mlgualtieri/CSS-Exfil-Protection)."
+    },
+    {
+      "id": "web-browsing:deactivate-activex",
+      "order": 28,
+      "point": "Tắt ActiveX",
+      "priority": "optional",
+      "details": "ActiveX là một API tiện ích mở rộng tích hợp sẵn và bật mặc định trên trình duyệt Internet Explorer của Microsoft. Hiện nó hầu như không còn được dùng, nhưng vì cấp quyền truy cập rất sâu cho plugin và tiềm ẩn nhiều nguy hiểm, bạn nên vô hiệu hóa nó."
+    },
+    {
+      "id": "web-browsing:disable-webrtc",
+      "order": 29,
+      "point": "Tắt WebRTC để tránh rò rỉ IP",
+      "priority": "optional",
+      "details": "WebRTC hỗ trợ gọi thoại/video chất lượng cao và chia sẻ tệp ngang hàng ngay trên trình duyệt. Tuy nhiên, nó có thể làm lộ địa chỉ IP thật của bạn ngay cả khi đang dùng proxy hoặc một số dịch vụ VPN. Bạn có thể [kiểm tra xem trình duyệt của mình có bị rò rỉ hay không tại đây](https://browserleaks.com/webrtc)."
+    },
+    {
+      "id": "web-browsing:spoof-html5-canvas-sig",
+      "order": 30,
+      "point": "Giả mạo dấu vân tay HTML5 Canvas",
+      "priority": "optional",
+      "details": "Kỹ thuật lấy dấu vân tay qua HTML5 Canvas (Canvas Fingerprinting) cho phép trang web định danh và theo dõi người dùng rất chính xác. Bạn có thể cài tiện ích Canvas-Fingerprint-Blocker để giả mạo dấu vân tay này, hoặc sử dụng trình duyệt [Tor](https://awesome-privacy.xyz/networking/anonymity-networks/tor)."
+    },
+    {
+      "id": "web-browsing:spoof-user-agent",
+      "order": 31,
+      "point": "Thay đổi User Agent định kỳ",
+      "priority": "optional",
+      "details": "Chuỗi User Agent tiết lộ cho trang web biết bạn đang dùng thiết bị, trình duyệt và phiên bản nào. Thay đổi User Agent định kỳ là một bước nhỏ giúp dấu vân tay trình duyệt của bạn bớt đặc trưng hơn."
+    },
+    {
+      "id": "web-browsing:disregard-dnt",
+      "order": 32,
+      "point": "Bỏ qua tùy chọn Do Not Track (DNT)",
+      "priority": "optional",
+      "details": "Bật tín hiệu Do Not Track hầu như không mấy tác dụng, vì phần lớn trang web không tuân thủ yêu cầu này. Hơn nữa, do ít người bật nên tùy chọn này vô tình còn làm dấu vân tay trình duyệt của bạn thêm khác biệt và dễ bị nhận diện hơn."
+    },
+    {
+      "id": "web-browsing:prevent-hsts-tracking",
+      "order": 33,
+      "point": "Ngăn theo dõi qua HSTS",
+      "priority": "optional",
+      "details": "HSTS vốn được thiết kế để tăng cường bảo mật cho trang web, nhưng cũng gây lo ngại về quyền riêng tư vì cho phép bên vận hành tạo ra dạng siêu cookie (super-cookie) để theo dõi người dùng. Trên các trình duyệt nhân Chromium, bạn có thể vô hiệu hóa bằng cách truy cập `chrome://net-internals/#hsts`."
+    },
+    {
+      "id": "web-browsing:prevent-automatic-browser-connections",
+      "order": 34,
+      "point": "Ngăn trình duyệt tự động kết nối nền",
+      "priority": "optional",
+      "details": "Ngay cả khi bạn không sử dụng, trình duyệt vẫn có thể tự động gửi dữ liệu về máy chủ để báo cáo hoạt động sử dụng, phân tích và chẩn đoán lỗi. Bạn có thể vào phần cài đặt để tắt bớt các kết nối nền này."
+    },
+    {
+      "id": "web-browsing:enable-1st-party-isolation",
+      "order": 35,
+      "point": "Bật cô lập bên thứ nhất (First-Party Isolation)",
+      "priority": "optional",
+      "details": "[First Party Isolation](https://addons.mozilla.org/en-US/firefox/addon/first-party-isolation/) giúp giới hạn mọi nguồn định danh và trạng thái trình duyệt trong phạm vi tên miền hiển thị trên thanh địa chỉ, nhờ đó giảm đáng kể khả năng bị theo dõi."
+    },
+    {
+      "id": "web-browsing:strip-tracking-params-from-urls",
+      "order": 36,
+      "point": "Loại bỏ tham số theo dõi khỏi đường dẫn URL",
+      "priority": "advanced",
+      "details": "Các trang web thường gắn thêm tham số GET vào cuối đường link bạn bấm để ghi nhận nguồn truy cập hoặc người giới thiệu. Bạn có thể tự xóa thủ công các đoạn này, hoặc cài tiện ích như [ClearURLs](https://awesome-privacy.xyz/security-tools/browser-extensions/clearurls) để tự động làm sạch tham số theo dõi khỏi URL."
+    },
+    {
+      "id": "web-browsing:first-launch-security",
+      "order": 37,
+      "point": "Thiết lập bảo mật ngay lần mở trình duyệt đầu tiên",
+      "priority": "advanced",
+      "details": "Sau khi vừa cài trình duyệt mới, ngay trong lần khởi chạy đầu tiên (trước khi bạn kịp chỉnh cài đặt quyền riêng tư), đa số trình duyệt sẽ tự động kết nối về máy chủ hãng. Vì vậy, sau khi cài đặt xong, bạn nên ngắt kết nối Internet trước, mở trình duyệt để thiết lập xong các tùy chọn riêng tư rồi mới bật mạng lại."
+    },
+    {
+      "id": "web-browsing:use-the-tor-browser",
+      "order": 38,
+      "point": "Sử dụng trình duyệt Tor",
+      "priority": "advanced",
+      "details": "Dự án [Tor](https://awesome-privacy.xyz/networking/anonymity-networks/tor) cung cấp trình duyệt giúp mã hóa và định tuyến lưu lượng mạng của bạn qua nhiều nút trung gian, bảo vệ bạn khỏi bị nghe lén và theo dõi. Nhược điểm chính là tốc độ tải trang chậm hơn và trải nghiệm duyệt web kém mượt hơn bình thường."
+    },
+    {
+      "id": "web-browsing:disable-javascript",
+      "order": 39,
+      "point": "Tắt JavaScript",
+      "priority": "advanced",
+      "details": "Phần lớn ứng dụng web hiện đại đều dựa vào JavaScript, nên tắt tính năng này sẽ làm trải nghiệm duyệt web bị hạn chế đáng kể. Tuy nhiên, nếu bạn cần mức độ bảo vệ tối đa, việc tắt JavaScript sẽ thu hẹp rất mạnh bề mặt tấn công."
+    }
+  ]
+}

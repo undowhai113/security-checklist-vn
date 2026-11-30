@@ -1,0 +1,153 @@
+{
+  "order": 4,
+  "slug": "messaging",
+  "title": "Nhắn tin & Liên lạc",
+  "description": "Giữ cho các cuộc trò chuyện của bạn luôn riêng tư và an toàn",
+  "intro": "Tin nhắn chứa nhiều thông tin cá nhân nhạy cảm nhất mà chúng ta tạo ra, nhưng trên nhiều nền tảng phổ biến, nhà cung cấp dịch vụ vẫn có thể đọc được nội dung và có thể bị yêu cầu cung cấp cho bên thứ ba. Mã hóa đầu cuối (End-to-End Encryption) giúp ngăn chặn điều này, nhưng chỉ thật sự hiệu quả khi được bật mặc định, mã nguồn mở để cộng đồng kiểm chứng và ứng dụng được duy trì cập nhật thường xuyên. Ngoài ra, bạn cũng cần chú ý đến siêu dữ liệu (metadata), bởi thông tin bạn nhắn tin với ai và vào lúc nào đôi khi tiết lộ nhiều không kém nội dung cuộc trò chuyện.",
+  "icon": "messaging",
+  "softwareLinks": [
+    {
+      "title": "Ứng dụng nhắn tin bảo mật",
+      "url": "https://github.com/Lissy93/awesome-privacy#encrypted-messaging"
+    },
+    {
+      "title": "Nền tảng nhắn tin ngang hàng (P2P)",
+      "url": "https://github.com/Lissy93/awesome-privacy#p2p-messaging"
+    }
+  ],
+  "checklist": [
+    {
+      "id": "messaging:only-use-fully-end-to-end-encrypted-messengers",
+      "order": 1,
+      "point": "Chỉ dùng ứng dụng nhắn tin có mã hóa đầu cuối hoàn toàn",
+      "priority": "essential",
+      "details": "Mã hóa đầu cuối là cơ chế liên lạc trong đó tin nhắn được mã hóa ngay trên thiết bị của bạn và chỉ được giải mã khi đến tay đúng người nhận. Nhờ vậy, bất kỳ ai chặn bắt lưu lượng mạng hay có quyền truy cập vào máy chủ trung tâm lưu trữ dữ liệu cũng đều không thể đọc được nội dung tin nhắn."
+    },
+    {
+      "id": "messaging:use-only-open-source-messaging-platforms",
+      "order": 2,
+      "point": "Chỉ dùng các nền tảng nhắn tin mã nguồn mở",
+      "priority": "essential",
+      "details": "Khi ứng dụng là mã nguồn mở, bất kỳ chuyên gia bảo mật nào cũng có thể độc lập xem xét và kiểm toán mã nguồn để đảm bảo không có cửa hậu (backdoor), lỗ hổng hay vấn đề bảo mật ẩn giấu nào."
+    },
+    {
+      "id": "messaging:use-a-trustworthy-messaging-platform",
+      "order": 3,
+      "point": "Chọn nền tảng nhắn tin đáng tin cậy",
+      "priority": "essential",
+      "details": "Khi lựa chọn ứng dụng nhắn tin mã hóa, hãy đảm bảo ứng dụng đó hoàn toàn mã nguồn mở, hoạt động ổn định, được duy trì cập nhật thường xuyên và lý tưởng nhất là được phát triển bởi đội ngũ uy tín."
+    },
+    {
+      "id": "messaging:check-security-settings",
+      "order": 4,
+      "point": "Kiểm tra và bật các cài đặt bảo mật",
+      "priority": "essential",
+      "details": "Bật các tính năng bảo mật như xác minh danh bạ, thông báo thay đổi khóa bảo mật và mã hóa. Đồng thời, tắt những tính năng phụ không phục vụ bảo mật như xác nhận đã đọc, trạng thái hoạt động gần nhất và thông báo đang nhập tin nhắn."
+    },
+    {
+      "id": "messaging:ensure-your-recipients-environment-is-secure",
+      "order": 5,
+      "point": "Đảm bảo thiết bị của người nhận cũng an toàn",
+      "priority": "essential",
+      "details": "Cuộc trò chuyện của bạn chỉ an toàn tương đương với mắt xích yếu nhất. Cách dễ nhất để xâm nhập một kênh liên lạc thường là nhắm vào người hoặc thiết bị có mức độ bảo vệ kém nhất."
+    },
+    {
+      "id": "messaging:disable-cloud-services",
+      "order": 6,
+      "point": "Tắt các dịch vụ đồng bộ đám mây và bản web đi kèm",
+      "priority": "essential",
+      "details": "Một số ứng dụng nhắn tin trên điện thoại có thêm phiên bản web hoặc ứng dụng máy tính đi kèm. Điều này không chỉ làm tăng bề mặt tấn công mà còn từng liên quan đến nhiều sự cố bảo mật nghiêm trọng, vì vậy bạn nên tránh sử dụng nếu có thể."
+    },
+    {
+      "id": "messaging:secure-group-chats",
+      "order": 7,
+      "point": "Bảo vệ các nhóm chat cẩn thận",
+      "priority": "essential",
+      "details": "Nhóm chat càng đông thành viên thì nguy cơ rò rỉ thông tin càng tăng theo cấp số nhân do bề mặt tấn công mở rộng. Hãy định kỳ rà soát danh sách để chắc chắn mọi thành viên trong nhóm đều hợp lệ và đáng tin cậy."
+    },
+    {
+      "id": "messaging:create-a-safe-environment-for-communication",
+      "order": 8,
+      "point": "Tạo môi trường liên lạc an toàn",
+      "priority": "essential",
+      "details": "Liên lạc số của bạn có thể bị theo dõi hoặc chặn bắt ở nhiều khâu khác nhau, bao gồm: thiết bị của bạn hoặc người tham gia cuộc trò chuyện, nhà cung cấp dịch vụ internet (ISP), cổng mạng quốc gia hoặc hệ thống ghi nhật ký của cơ quan chức năng, nhà cung cấp ứng dụng nhắn tin và các máy chủ trung gian."
+    },
+    {
+      "id": "messaging:agree-on-a-communication-plan",
+      "order": 9,
+      "point": "Thống nhất trước kế hoạch liên lạc",
+      "priority": "optional",
+      "details": "Trong một số tình huống quan trọng, bạn nên thống nhất sẵn một kế hoạch liên lạc, bao gồm cả kênh chính và kênh dự phòng an toàn để vẫn có thể kết nối với nhau khi cần."
+    },
+    {
+      "id": "messaging:strip-meta-data-from-media",
+      "order": 10,
+      "point": "Xóa siêu dữ liệu (metadata) khỏi ảnh, video và tệp tin",
+      "priority": "optional",
+      "details": "Siêu dữ liệu là \"dữ liệu mô tả dữ liệu\" — tức thông tin đính kèm theo tệp tin hoặc giao dịch. Khi gửi ảnh, tệp ghi âm, video hay tài liệu, bạn có thể vô tình tiết lộ nhiều thông tin hơn dự định."
+    },
+    {
+      "id": "messaging:defang-urls",
+      "order": 11,
+      "point": "Vô hiệu hóa tự động xem trước liên kết (Defang URL)",
+      "priority": "optional",
+      "details": "Gửi đường dẫn (URL) qua nhiều dịch vụ nhắn tin có thể vô tình làm lộ thông tin cá nhân của bạn, bởi quá trình tạo ảnh thu nhỏ hoặc khung xem trước thường được thực hiện trực tiếp từ thiết bị người dùng (phía máy khách)."
+    },
+    {
+      "id": "messaging:verify-your-recipient",
+      "order": 12,
+      "point": "Xác minh đúng danh tính người nhận",
+      "priority": "optional",
+      "details": "Luôn đảm bảo bạn đang trò chuyện đúng với người cần liên hệ và tài khoản của họ không bị chiếm quyền kiểm soát. Một cách hiệu quả là dùng ứng dụng có hỗ trợ tính năng xác minh danh bạ."
+    },
+    {
+      "id": "messaging:enable-ephemeral-messages",
+      "order": 13,
+      "point": "Bật tin nhắn tự hủy",
+      "priority": "optional",
+      "details": "Tính năng tin nhắn tự hủy giúp nội dung tự động xóa sau một khoảng thời gian cài đặt sẵn. Nhờ vậy, nếu thiết bị của bạn bị mất, bị đánh cắp hoặc bị thu giữ, kẻ xấu chỉ có thể tiếp cận những trao đổi gần nhất."
+    },
+    {
+      "id": "messaging:avoid-sms",
+      "order": 14,
+      "point": "Tránh dùng tin nhắn SMS",
+      "priority": "optional",
+      "details": "SMS tuy tiện lợi nhưng không hề an toàn. Tin nhắn SMS dễ bị chặn nghe lén, tấn công chiếm đoạt SIM (SIM swapping), giả mạo nội dung và phát tán mã độc."
+    },
+    {
+      "id": "messaging:watch-out-for-trackers",
+      "order": 15,
+      "point": "Cảnh giác với trình theo dõi tích hợp trong ứng dụng",
+      "priority": "optional",
+      "details": "Hãy thận trọng với các ứng dụng nhắn tin có gắn trình theo dõi (tracker), vì dữ liệu thống kê sử dụng chi tiết mà chúng thu thập thường rất xâm phạm quyền riêng tư và đôi khi có thể làm lộ danh tính cũng như thông tin cá nhân mà bạn không muốn chia sẻ."
+    },
+    {
+      "id": "messaging:consider-jurisdiction",
+      "order": 16,
+      "point": "Cân nhắc khu vực pháp lý của nhà cung cấp",
+      "priority": "advanced",
+      "details": "Bạn cũng nên xem xét khu vực pháp lý nơi tổ chức vận hành ứng dụng đặt trụ sở và nơi lưu trữ dữ liệu máy chủ."
+    },
+    {
+      "id": "messaging:use-an-anonymous-platform",
+      "order": 17,
+      "point": "Sử dụng nền tảng nhắn tin ẩn danh",
+      "priority": "advanced",
+      "details": "Nếu bạn cho rằng mình có nguy cơ trở thành mục tiêu theo dõi, hãy chọn một nền tảng nhắn tin ẩn danh không yêu cầu số điện thoại hay bất kỳ thông tin định danh cá nhân nào khi đăng ký và sử dụng."
+    },
+    {
+      "id": "messaging:ensure-forward-secrecy-is-supported",
+      "order": 18,
+      "point": "Đảm bảo hỗ trợ bảo mật chuyển tiếp (Forward Secrecy)",
+      "priority": "advanced",
+      "details": "Hãy chọn nền tảng có triển khai cơ chế bảo mật chuyển tiếp (Forward Secrecy), trong đó ứng dụng tự động tạo một khóa mã hóa mới cho từng tin nhắn."
+    },
+    {
+      "id": "messaging:consider-a-decentralized-platform",
+      "order": 19,
+      "point": "Cân nhắc dùng nền tảng phi tập trung",
+      "priority": "advanced",
+      "details": "Khi toàn bộ dữ liệu đi qua một nhà cung cấp trung tâm, bạn buộc phải đặt niềm tin vào họ với cả nội dung lẫn siêu dữ liệu của mình, và không thể tự kiểm chứng hệ thống đang chạy có hoàn toàn minh bạch hay không bị cài cửa hậu."
+    }
+  ]
+}

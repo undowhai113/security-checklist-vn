@@ -1,0 +1,130 @@
+{
+  "order": 11,
+  "slug": "physical-security",
+  "title": "An toàn vật lý",
+  "description": "Các biện pháp phòng ngừa sự cố an ninh ngoài đời thực",
+  "intro": "Hồ sơ công khai thường chứa nhiều thông tin cá nhân nhạy cảm (họ tên, ngày sinh, số điện thoại, email, địa chỉ, dân tộc...) và được tổng hợp từ nhiều nguồn khác nhau (điều tra dân số, giấy khai sinh/khai tử/kết hôn, danh sách cử tri, dữ liệu tiếp thị, cơ sở dữ liệu khách hàng, đăng ký xe cơ giới, giấy phép hành nghề/kinh doanh và toàn bộ hồ sơ tòa án chi tiết). Những thông tin nhạy cảm này lại [rất dễ và hợp pháp để tra cứu](https://www.consumerreports.org/consumerist/its-creepy-but-not-illegal-for-this-website-to-provide-all-your-public-info-to-anyone/), kéo theo nhiều [lo ngại nghiêm trọng về quyền riêng tư](https://privacyrights.org/resources/public-records-internet-privacy-dilemma) như đánh cắp danh tính, nguy cơ mất an toàn cá nhân do bị theo dõi, hủy hoại danh tiếng hay bị lập hồ sơ giám sát.\n\nCamera giám sát (CCTV) là một trong những cách chủ yếu mà doanh nghiệp, cá nhân và chính phủ dùng để theo dõi lộ trình di chuyển của bạn. Tại London (Anh), trung bình một người lọt vào ống kính camera khoảng 500 lần mỗi ngày. Mạng lưới này vẫn tiếp tục mở rộng, và ở nhiều thành phố trên thế giới, công nghệ nhận diện khuôn mặt đang được triển khai, cho phép cơ quan chức năng xác định danh tính người xuất hiện trên hình ảnh theo thời gian thực.\nXác thực mạnh, mã hóa thiết bị, cập nhật bản vá phần mềm hay duyệt web ẩn danh có thể trở nên vô tác dụng nếu ai đó tiếp cận trực tiếp được bạn, thiết bị và dữ liệu của bạn. Phần này trình bày các biện pháp cơ bản để bảo vệ an toàn vật lý.",
+  "icon": "physical",
+  "softwareLinks": [],
+  "checklist": [
+    {
+      "id": "physical-security:destroy-sensitive-documents",
+      "order": 1,
+      "point": "Hủy giấy tờ nhạy cảm trước khi vứt bỏ",
+      "priority": "essential",
+      "details": "Cắt vụn hoặc che xóa kỹ các giấy tờ chứa thông tin nhạy cảm trước khi bỏ đi để phòng tránh đánh cắp danh tính và bảo mật thông tin."
+    },
+    {
+      "id": "physical-security:opt-out-of-public-records",
+      "order": 2,
+      "point": "Yêu cầu gỡ thông tin khỏi hồ sơ công khai",
+      "priority": "essential",
+      "details": "Liên hệ các trang web tra cứu thông tin cá nhân để yêu cầu gỡ bỏ dữ liệu hiển thị về bạn, có thể tham khảo các hướng dẫn như Personal Data Removal Workbook của Michael Bazzell."
+    },
+    {
+      "id": "physical-security:watermark-documents",
+      "order": 3,
+      "point": "Đóng dấu mờ (watermark) lên bản sao giấy tờ",
+      "priority": "essential",
+      "details": "Chèn dấu mờ ghi tên người nhận và ngày gửi lên các bản sao kỹ thuật số của giấy tờ cá nhân để dễ truy vết nguồn rò rỉ nếu xảy ra sự cố."
+    },
+    {
+      "id": "physical-security:don-t-reveal-info-on-inbound-calls",
+      "order": 4,
+      "point": "Không tiết lộ thông tin qua các cuộc gọi đến",
+      "priority": "essential",
+      "details": "Chỉ cung cấp dữ liệu cá nhân trong các cuộc gọi do chính bạn chủ động gọi đi và đã xác minh đúng số điện thoại của bên nhận."
+    },
+    {
+      "id": "physical-security:stay-alert",
+      "order": 5,
+      "point": "Luôn cảnh giác với môi trường xung quanh",
+      "priority": "essential",
+      "details": "Chú ý quan sát xung quanh và đánh giá các rủi ro tiềm ẩn khi đến những môi trường mới."
+    },
+    {
+      "id": "physical-security:secure-perimeter",
+      "order": 6,
+      "point": "Đảm bảo an ninh cho nơi lưu trữ thiết bị",
+      "priority": "essential",
+      "details": "Bảo vệ an toàn vật lý tại khu vực đặt các thiết bị chứa thông tin cá nhân bằng cách hạn chế tối đa người lạ tiếp cận và sử dụng hệ thống phát hiện xâm nhập."
+    },
+    {
+      "id": "physical-security:physically-secure-devices",
+      "order": 7,
+      "point": "Bảo vệ thiết bị bằng phụ kiện vật lý",
+      "priority": "essential",
+      "details": "Áp dụng các biện pháp bảo vệ vật lý cho thiết bị như khóa cáp Kensington, nắp che webcam và miếng dán chống nhìn trộm màn hình."
+    },
+    {
+      "id": "physical-security:keep-devices-out-of-direct-sight",
+      "order": 8,
+      "point": "Đặt thiết bị ngoài tầm nhìn trực tiếp từ bên ngoài",
+      "priority": "essential",
+      "details": "Tránh để thiết bị ở vị trí dễ nhìn thấy trực tiếp từ bên ngoài nhằm giảm nguy cơ trộm cắp và rủi ro bị theo dõi, nghe lén bằng tia laser."
+    },
+    {
+      "id": "physical-security:protect-your-pin",
+      "order": 9,
+      "point": "Che chắn khi nhập mã PIN",
+      "priority": "essential",
+      "details": "Che kín tay khi nhập mã PIN để tránh người xung quanh hoặc camera nhìn thấy, và lau sạch màn hình cảm ứng sau khi sử dụng."
+    },
+    {
+      "id": "physical-security:check-for-skimmers",
+      "order": 10,
+      "point": "Kiểm tra thiết bị đọc trộm thẻ (skimmer)",
+      "priority": "essential",
+      "details": "Quan sát kỹ máy ATM và các thiết bị công cộng để phát hiện bộ đọc trộm thẻ hoặc dấu hiệu cạy phá bất thường trước khi sử dụng."
+    },
+    {
+      "id": "physical-security:protect-your-home-address",
+      "order": 11,
+      "point": "Bảo vệ địa chỉ nhà riêng",
+      "priority": "optional",
+      "details": "Sử dụng điểm nhận hàng thay thế, địa chỉ chuyển tiếp thư và các phương thức thanh toán ẩn danh để giữ kín địa chỉ nhà riêng."
+    },
+    {
+      "id": "physical-security:use-a-portable-door-lock-when-travelling",
+      "order": 12,
+      "point": "Dùng khóa chốt cửa di động khi đi du lịch, công tác",
+      "priority": "optional",
+      "details": "Người khác vẫn có thể giữ chìa khóa phòng khách sạn hoặc nhà thuê của bạn. Một chiếc chốt khóa cửa di động hoặc báo động cửa có giá khá rẻ nhưng giúp ngăn người lạ lẻn vào mà bạn không hay biết."
+    },
+    {
+      "id": "physical-security:use-a-pin-not-biometrics",
+      "order": 13,
+      "point": "Dùng mã PIN thay cho sinh trắc học",
+      "priority": "advanced",
+      "details": "Ưu tiên mở khóa thiết bị bằng mã PIN thay vì vân tay hoặc khuôn mặt trong các tình huống có nguy cơ bị cưỡng ép mở khóa về mặt pháp lý."
+    },
+    {
+      "id": "physical-security:reduce-exposure-to-cctv",
+      "order": 14,
+      "point": "Hạn chế xuất hiện trước camera giám sát (CCTV)",
+      "priority": "advanced",
+      "details": "Sử dụng trang phục hóa trang và chọn lộ trình di chuyển ít camera hơn để giảm mức độ bị giám sát."
+    },
+    {
+      "id": "physical-security:anti-facial-recognition-clothing",
+      "order": 15,
+      "point": "Mặc trang phục chống nhận diện khuôn mặt",
+      "priority": "advanced",
+      "details": "Chọn trang phục có họa tiết đặc biệt được thiết kế nhằm đánh lừa công nghệ nhận diện khuôn mặt."
+    },
+    {
+      "id": "physical-security:reduce-night-vision-exposure",
+      "order": 16,
+      "point": "Giảm khả năng bị camera nhìn đêm ghi hình",
+      "priority": "advanced",
+      "details": "Sử dụng nguồn sáng hồng ngoại (IR) hoặc kính phản quang để gây nhiễu và cản trở camera nhìn đêm."
+    },
+    {
+      "id": "physical-security:protect-your-dna",
+      "order": 17,
+      "point": "Bảo vệ dữ liệu ADN cá nhân",
+      "priority": "advanced",
+      "details": "Tránh gửi mẫu ADN cho các trang web xét nghiệm phả hệ và thận trọng để không bỏ lại dấu vết ADN không cần thiết."
+    }
+  ]
+}

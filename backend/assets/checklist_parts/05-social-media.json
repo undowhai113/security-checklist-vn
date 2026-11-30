@@ -1,0 +1,126 @@
+{
+  "order": 5,
+  "slug": "social-media",
+  "title": "Mạng xã hội",
+  "description": "Giảm thiểu rủi ro khi tham gia các cộng đồng trực tuyến",
+  "intro": "Các cộng đồng trực tuyến đã xuất hiện từ khi internet ra đời, mang lại cơ hội kết nối, trò chuyện và chia sẻ cho mọi người trên khắp thế giới. Dù mạng xã hội là cách tuyệt vời để giao lưu và gắn kết, chúng cũng có mặt trái — tồn tại [những lo ngại nghiêm trọng về quyền riêng tư của dịch vụ mạng xã hội](https://en.wikipedia.org/wiki/Privacy_concerns_with_social_networking_services), bởi các nền tảng này thuộc sở hữu của các tập đoàn tư nhân kiếm tiền bằng cách thu thập dữ liệu cá nhân và bán lại, thường là cho các bên quảng cáo thứ ba.\nHãy bảo mật tài khoản và siết chặt cài đặt quyền riêng tư, nhưng luôn nhớ rằng kể cả khi đã làm vậy, mọi dữ liệu bạn tải lên (dù cố ý hay vô tình) về bản chất đều có thể trở thành công khai. Nếu có thể, hãy hạn chế sử dụng các mạng xã hội truyền thống.",
+  "icon": "social",
+  "softwareLinks": [
+    {
+      "title": "Mạng xã hội thay thế chú trọng quyền riêng tư",
+      "url": "https://github.com/Lissy93/awesome-privacy#social-networks"
+    },
+    {
+      "title": "Nền tảng video thay thế",
+      "url": "https://github.com/Lissy93/awesome-privacy#video-platforms"
+    },
+    {
+      "title": "Nền tảng viết blog thay thế",
+      "url": "https://github.com/Lissy93/awesome-privacy#blogging-platforms"
+    },
+    {
+      "title": "Trình đọc và tổng hợp tin tức",
+      "url": "https://github.com/Lissy93/awesome-privacy#news-readers-and-aggregation"
+    }
+  ],
+  "checklist": [
+    {
+      "id": "social-media:secure-your-account",
+      "order": 1,
+      "point": "Bảo mật tài khoản mạng xã hội",
+      "priority": "essential",
+      "details": "Tài khoản mạng xã hội rất thường xuyên bị đánh cắp hoặc chiếm quyền kiểm soát. Để tự bảo vệ mình, hãy đặt mật khẩu mạnh, dùng riêng cho từng tài khoản và bật xác thực 2 yếu tố (2FA)."
+    },
+    {
+      "id": "social-media:check-privacy-settings",
+      "order": 2,
+      "point": "Kiểm tra cài đặt quyền riêng tư",
+      "priority": "essential",
+      "details": "Hầu hết mạng xã hội đều cho phép bạn kiểm soát cài đặt quyền riêng tư. Hãy rà soát định kỳ để chắc chắn bạn thật sự thoải mái với những thông tin đang hiển thị và đối tượng được phép xem."
+    },
+    {
+      "id": "social-media:think-of-all-interactions-as-public",
+      "order": 3,
+      "point": "Coi mọi tương tác đều là công khai",
+      "priority": "essential",
+      "details": "Trên nhiều mạng xã hội vẫn có không ít cách để xem được nội dung vốn đặt ở chế độ \"riêng tư\" của người dùng. Vì vậy, trước khi tải lên, đăng bài hay bình luận bất cứ điều gì, hãy tự hỏi: \"Mình có ngại không nếu điều này bị công khai hoàn toàn?\""
+    },
+    {
+      "id": "social-media:think-of-all-interactions-as-permanent",
+      "order": 4,
+      "point": "Coi mọi nội dung đã đăng là tồn tại vĩnh viễn",
+      "priority": "essential",
+      "details": "Gần như mọi bài viết, bình luận, hình ảnh... đều liên tục được vô số dịch vụ bên thứ ba sao lưu, lưu trữ và lập chỉ mục công khai gần như mãi mãi."
+    },
+    {
+      "id": "social-media:don-t-reveal-too-much",
+      "order": 5,
+      "point": "Không tiết lộ quá nhiều thông tin cá nhân",
+      "priority": "essential",
+      "details": "Thông tin trên trang cá nhân là \"mỏ vàng\" đối với tin tặc, giúp chúng cá nhân hóa các chiêu trò lừa đảo (phishing) nhắm vào bạn. Tránh chia sẻ quá chi tiết như ngày sinh, quê quán, trường học..."
+    },
+    {
+      "id": "social-media:be-careful-what-you-upload",
+      "order": 6,
+      "point": "Cẩn trọng với những gì bạn đăng tải",
+      "priority": "essential",
+      "details": "Dòng trạng thái, bình luận, lượt check-in hay ảnh và video có thể vô tình tiết lộ nhiều thông tin hơn bạn định chia sẻ. Điều này đặc biệt dễ xảy ra với ảnh và video khi các chi tiết nhạy cảm lọt vào khung cảnh phía sau."
+    },
+    {
+      "id": "social-media:don-t-share-email-or-phone-number",
+      "order": 7,
+      "point": "Không công khai email hoặc số điện thoại",
+      "priority": "essential",
+      "details": "Đăng địa chỉ email thật hoặc số điện thoại di động sẽ tiếp thêm dữ liệu cho tin tặc, kẻ quấy rối và tin nhắn rác, đồng thời khiến các bí danh, tài khoản riêng biệt hay dữ liệu khác nhau của bạn dễ bị liên kết với nhau."
+    },
+    {
+      "id": "social-media:don-t-grant-unnecessary-permissions",
+      "order": 8,
+      "point": "Không cấp các quyền truy cập không cần thiết",
+      "priority": "essential",
+      "details": "Theo mặc định, nhiều ứng dụng mạng xã hội phổ biến sẽ xin quyền truy cập danh bạ, nhật ký cuộc gọi, vị trí, lịch sử tin nhắn... Nếu ứng dụng không thật sự cần những quyền này, đừng cấp phép."
+    },
+    {
+      "id": "social-media:be-careful-of-3rd-party-integrations",
+      "order": 9,
+      "point": "Cẩn trọng với liên kết ứng dụng bên thứ ba",
+      "priority": "essential",
+      "details": "Tránh đăng ký tài khoản ở dịch vụ khác bằng nút đăng nhập qua mạng xã hội, đồng thời thu hồi quyền truy cập của những ứng dụng mạng xã hội bạn không còn sử dụng."
+    },
+    {
+      "id": "social-media:avoid-publishing-geo-data-while-still-onsite",
+      "order": 10,
+      "point": "Không đăng thông tin vị trí khi vẫn đang ở tại chỗ",
+      "priority": "essential",
+      "details": "Nếu bạn định chia sẻ bất kỳ nội dung nào tiết lộ vị trí, hãy đợi đến khi rời khỏi nơi đó rồi mới đăng. Điều này đặc biệt quan trọng khi bạn đi du lịch, ở nhà hàng, khuôn viên trường học, khách sạn/khu nghỉ dưỡng, tòa nhà công cộng hoặc sân bay."
+    },
+    {
+      "id": "social-media:remove-metadata-before-uploading-media",
+      "order": 11,
+      "point": "Xóa siêu dữ liệu (EXIF) trước khi tải ảnh lên",
+      "priority": "optional",
+      "details": "Hầu hết điện thoại thông minh và một số máy ảnh tự động gắn kèm rất nhiều dữ liệu bổ sung (gọi là dữ liệu EXIF) vào mỗi bức ảnh. Hãy xóa dữ liệu này trước khi tải ảnh lên mạng."
+    },
+    {
+      "id": "social-media:implement-image-cloaking",
+      "order": 12,
+      "point": "Áp dụng kỹ thuật che giấu nhận diện khuôn mặt cho ảnh",
+      "priority": "advanced",
+      "details": "Các công cụ như Fawkes có thể điều chỉnh cực kỳ tinh vi cấu trúc khuôn mặt trong ảnh theo cách mắt thường không thể nhận ra, nhưng lại ngăn chặn được các hệ thống nhận diện khuôn mặt nhận diện bạn."
+    },
+    {
+      "id": "social-media:consider-false-information",
+      "order": 13,
+      "point": "Cân nhắc dùng bí danh và thông tin không định danh",
+      "priority": "advanced",
+      "details": "Nếu bạn chỉ muốn đọc tin và không định đăng tải nhiều, hãy cân nhắc sử dụng tên bí danh cùng thông tin liên hệ không gắn với danh tính thật."
+    },
+    {
+      "id": "social-media:don-t-have-any-social-media-accounts",
+      "order": 14,
+      "point": "Không sử dụng tài khoản mạng xã hội nào",
+      "priority": "advanced",
+      "details": "Mạng xã hội về bản chất không đảm bảo quyền riêng tư, vì vậy để đạt mức an toàn và riêng tư trực tuyến tối đa, hãy tránh sử dụng mọi nền tảng mạng xã hội phổ thông."
+    }
+  ]
+}

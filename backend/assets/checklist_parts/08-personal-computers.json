@@ -1,0 +1,285 @@
+{
+  "order": 8,
+  "slug": "personal-computers",
+  "title": "Máy tính cá nhân",
+  "description": "Bảo vệ hệ điều hành, dữ liệu và hoạt động trên máy tính cá nhân",
+  "intro": "Dù Windows và macOS (OS X) rất dễ dùng và tiện lợi, cả hai vẫn chưa thực sự an toàn. Hệ điều hành là cầu nối giữa phần cứng và mọi ứng dụng trên máy, nên nếu bị xâm nhập, hậu quả có thể rất nghiêm trọng.",
+  "icon": "computer",
+  "softwareLinks": [
+    {
+      "title": "Hệ điều hành bảo mật",
+      "url": "https://github.com/Lissy93/awesome-privacy#desktop-operating-systems"
+    },
+    {
+      "title": "Công cụ bảo vệ Linux",
+      "url": "https://github.com/Lissy93/awesome-privacy#linux-defences"
+    },
+    {
+      "title": "Công cụ bảo vệ Windows",
+      "url": "https://github.com/Lissy93/awesome-privacy#windows-defences"
+    },
+    {
+      "title": "Công cụ bảo vệ macOS",
+      "url": "https://github.com/Lissy93/awesome-privacy#mac-os-defences"
+    },
+    {
+      "title": "Chống mã độc (Anti-Malware)",
+      "url": "https://github.com/Lissy93/awesome-privacy#anti-malware"
+    },
+    {
+      "title": "Tường lửa",
+      "url": "https://github.com/Lissy93/awesome-privacy#firewalls-1"
+    },
+    {
+      "title": "Mã hóa tệp tin",
+      "url": "https://github.com/Lissy93/awesome-privacy#file-encryption"
+    }
+  ],
+  "checklist": [
+    {
+      "id": "personal-computers:keep-your-system-up-to-date",
+      "order": 1,
+      "point": "Cập nhật hệ thống thường xuyên",
+      "priority": "essential",
+      "details": "Các bản cập nhật hệ điều hành giúp vá lỗ hổng bảo mật, cải thiện hiệu năng và đôi khi bổ sung tính năng mới. Hãy cài đặt ngay khi có thông báo cập nhật."
+    },
+    {
+      "id": "personal-computers:encrypt-your-device",
+      "order": 2,
+      "point": "Mã hóa toàn bộ ổ đĩa",
+      "priority": "essential",
+      "details": "Bật tính năng mã hóa toàn bộ ổ đĩa bằng BitLocker trên Windows, FileVault trên macOS hoặc LUKS trên Linux. Cách này ngăn người lạ truy cập dữ liệu nếu máy tính bị thất lạc hoặc mất cắp."
+    },
+    {
+      "id": "personal-computers:backup-important-data",
+      "order": 3,
+      "point": "Sao lưu dữ liệu quan trọng",
+      "priority": "essential",
+      "details": "Duy trì các bản sao lưu đã mã hóa giúp bạn tránh mất dữ liệu khi gặp mã độc tống tiền (ransomware), mất cắp hoặc hỏng máy. Bạn có thể cân nhắc dùng [Cryptomator](https://awesome-privacy.xyz/security-tools/mobile-apps/cryptomator) cho dữ liệu lưu trên đám mây hoặc [VeraCrypt](https://awesome-privacy.xyz/essentials/file-encryption/veracrypt) cho ổ USB."
+    },
+    {
+      "id": "personal-computers:be-careful-plugging-usb-devices-into-your-comput",
+      "order": 4,
+      "point": "Cẩn trọng khi cắm USB vào máy tính",
+      "priority": "essential",
+      "details": "Các thiết bị USB lạ có thể tiềm ẩn mối nguy bảo mật nghiêm trọng. Bạn có thể cân nhắc tự tạo bộ lọc sạch USB bằng CIRCLean để kiểm tra thiết bị USB an toàn hơn trước khi sử dụng."
+    },
+    {
+      "id": "personal-computers:activate-screen-lock-when-idle",
+      "order": 5,
+      "point": "Bật tự động khóa màn hình khi không sử dụng",
+      "priority": "essential",
+      "details": "Hãy khóa màn hình mỗi khi rời khỏi máy tính và thiết lập yêu cầu nhập mật khẩu khi thoát chế độ ngủ hoặc màn hình chờ để tránh bị người khác truy cập trái phép."
+    },
+    {
+      "id": "personal-computers:disable-cortana-or-siri",
+      "order": 6,
+      "point": "Tắt trợ lý ảo Cortana hoặc Siri",
+      "priority": "essential",
+      "details": "Trợ lý giọng nói có thể ảnh hưởng đến quyền riêng tư vì dữ liệu âm thanh thường được gửi về máy chủ để xử lý. Hãy tắt hoặc giới hạn quyền lắng nghe của chúng."
+    },
+    {
+      "id": "personal-computers:review-your-installed-apps",
+      "order": 7,
+      "point": "Rà soát các ứng dụng đã cài đặt",
+      "priority": "essential",
+      "details": "Giữ số lượng phần mềm cài trên máy ở mức tối thiểu để giảm nguy cơ dính lỗ hổng bảo mật, đồng thời thường xuyên xóa bộ nhớ đệm (cache) của ứng dụng."
+    },
+    {
+      "id": "personal-computers:manage-permissions",
+      "order": 8,
+      "point": "Quản lý quyền truy cập của ứng dụng",
+      "priority": "essential",
+      "details": "Kiểm soát chặt ứng dụng nào được phép truy cập vị trí, camera, micro, danh bạ và các thông tin nhạy cảm khác trên máy tính."
+    },
+    {
+      "id": "personal-computers:disallow-usage-data-from-being-sent-to-the-cloud",
+      "order": 9,
+      "point": "Tắt tính năng gửi dữ liệu sử dụng lên đám mây",
+      "priority": "essential",
+      "details": "Hạn chế việc hệ điều hành tự động gửi thông tin sử dụng hoặc dữ liệu phản hồi lên máy chủ đám mây để bảo vệ quyền riêng tư của bạn."
+    },
+    {
+      "id": "personal-computers:avoid-quick-unlock",
+      "order": 10,
+      "point": "Tránh dùng cách mở khóa nhanh kém an toàn",
+      "priority": "essential",
+      "details": "Hãy dùng mật khẩu mạnh thay vì sinh trắc học hoặc mã PIN ngắn để mở khóa máy tính, giúp tăng cường mức độ bảo vệ."
+    },
+    {
+      "id": "personal-computers:power-off-computer-instead-of-standby",
+      "order": 11,
+      "point": "Tắt hẳn máy tính thay vì để chế độ ngủ (Standby)",
+      "priority": "essential",
+      "details": "Hãy tắt nguồn máy tính khi không dùng đến, đặc biệt nếu ổ đĩa của bạn đã được mã hóa, để đảm bảo dữ liệu luôn an toàn."
+    },
+    {
+      "id": "personal-computers:don-t-link-your-pc-with-your-microsoft-or-apple-",
+      "order": 12,
+      "point": "Không liên kết máy tính với tài khoản Microsoft hoặc Apple",
+      "priority": "optional",
+      "details": "Chỉ dùng tài khoản cục bộ (local account) trên máy để tránh tự động đồng bộ và lộ lọt dữ liệu. Hạn chế các dịch vụ đồng bộ có thể ảnh hưởng đến quyền riêng tư."
+    },
+    {
+      "id": "personal-computers:check-which-sharing-services-are-enabled",
+      "order": 13,
+      "point": "Kiểm tra các dịch vụ chia sẻ mạng đang bật",
+      "priority": "optional",
+      "details": "Tắt những tính năng chia sẻ qua mạng mà bạn không dùng đến để đóng lại các kẽ hở dễ bị kẻ xấu lợi dụng."
+    },
+    {
+      "id": "personal-computers:don-t-use-root-admin-account-for-non-admin-tasks",
+      "order": 14,
+      "point": "Không dùng tài khoản quản trị (Admin/Root) cho công việc hằng ngày",
+      "priority": "optional",
+      "details": "Sử dụng tài khoản người dùng tiêu chuẩn cho các tác vụ thường ngày và chỉ nâng quyền quản trị khi thật sự cần thay đổi hệ thống để hạn chế rủi ro nếu gặp lỗ hổng."
+    },
+    {
+      "id": "personal-computers:block-webcam-microphone",
+      "order": 15,
+      "point": "Che webcam và khóa micro khi không dùng",
+      "priority": "optional",
+      "details": "Che kín webcam lúc không sử dụng và cân nhắc chặn quyền ghi âm trái phép để bảo vệ sự riêng tư của bạn."
+    },
+    {
+      "id": "personal-computers:use-a-privacy-filter",
+      "order": 16,
+      "point": "Dùng miếng dán chống nhìn trộm màn hình",
+      "priority": "optional",
+      "details": "Sử dụng kính hoặc miếng dán chống nhìn trộm khi làm việc ở nơi công cộng để tránh bị nhìn lén màn hình và bảo vệ thông tin nhạy cảm."
+    },
+    {
+      "id": "personal-computers:physically-secure-device",
+      "order": 17,
+      "point": "Bảo vệ thiết bị về mặt vật lý",
+      "priority": "optional",
+      "details": "Dùng khóa dây Kensington để cố định laptop khi ở nơi công cộng và cân nhắc dùng nút khóa cổng kết nối để ngăn truy cập vật lý trái phép."
+    },
+    {
+      "id": "personal-computers:don-t-charge-devices-from-your-pc",
+      "order": 18,
+      "point": "Không sạc thiết bị di động qua cổng USB máy tính",
+      "priority": "optional",
+      "details": "Hãy dùng pin dự phòng hoặc củ sạc cắm ổ điện thay vì cắm sạc qua máy tính để tránh các rủi ro bảo mật phát sinh từ kết nối USB."
+    },
+    {
+      "id": "personal-computers:randomize-your-hardware-address-on-wi-fi",
+      "order": 19,
+      "point": "Bật địa chỉ MAC ngẫu nhiên khi dùng Wi-Fi",
+      "priority": "optional",
+      "details": "Thay đổi hoặc bật chế độ tạo địa chỉ MAC ngẫu nhiên để tránh bị theo dõi khi bạn kết nối giữa các mạng Wi-Fi khác nhau."
+    },
+    {
+      "id": "personal-computers:use-a-firewall",
+      "order": 20,
+      "point": "Sử dụng tường lửa",
+      "priority": "optional",
+      "details": "Cài đặt phần mềm tường lửa để giám sát và chặn các ứng dụng tự ý kết nối internet ngoài ý muốn, giúp phòng chống tấn công truy cập từ xa và rò rỉ dữ liệu riêng tư."
+    },
+    {
+      "id": "personal-computers:protect-against-software-keyloggers",
+      "order": 21,
+      "point": "Phòng chống phần mềm ghi lén phím bấm (Keylogger)",
+      "priority": "optional",
+      "details": "Sử dụng các công cụ mã hóa thao tác bàn phím để ngăn phần mềm keylogger ghi lại nội dung bạn gõ."
+    },
+    {
+      "id": "personal-computers:check-keyboard-connection",
+      "order": 22,
+      "point": "Kiểm tra cổng kết nối bàn phím",
+      "priority": "optional",
+      "details": "Khi dùng máy tính công cộng hoặc máy lạ, hãy kiểm tra kỹ dây và cổng cắm bàn phím để cảnh giác với các thiết bị phần cứng ghi lén phím bấm (hardware keylogger)."
+    },
+    {
+      "id": "personal-computers:prevent-keystroke-injection-attacks",
+      "order": 23,
+      "point": "Ngăn chặn tấn công giả lập bàn phím qua USB",
+      "priority": "optional",
+      "details": "Luôn khóa màn hình khi rời khỏi máy tính và cân nhắc dùng USBGuard hoặc các công cụ tương tự để ngăn kiểu tấn công chèn lệnh phím giả (keystroke injection) qua cổng USB."
+    },
+    {
+      "id": "personal-computers:don-t-use-commercial-free-anti-virus",
+      "order": 24,
+      "point": "Tránh cài phần mềm diệt virus \"miễn phí\" thương mại",
+      "priority": "optional",
+      "details": "Hãy tin dùng công cụ bảo mật tích hợp sẵn của hệ điều hành và tránh cài các phần mềm diệt virus miễn phí thương mại, vì nhiều sản phẩm trong số đó có nguy cơ xâm phạm quyền riêng tư và thu thập dữ liệu người dùng."
+    },
+    {
+      "id": "personal-computers:periodically-check-for-rootkits",
+      "order": 25,
+      "point": "Định kỳ kiểm tra mã độc ẩn sâu (Rootkit)",
+      "priority": "advanced",
+      "details": "Thường xuyên quét tìm rootkit để phát hiện và xử lý sớm nguy cơ kẻ xấu chiếm toàn quyền kiểm soát hệ thống, chẳng hạn bằng các công cụ như [chkrootkit](https://awesome-privacy.xyz/operating-systems/linux-defenses/chkrootkit)."
+    },
+    {
+      "id": "personal-computers:bios-boot-password",
+      "order": 26,
+      "point": "Đặt mật khẩu khởi động BIOS/UEFI",
+      "priority": "advanced",
+      "details": "Bật mật khẩu cho BIOS hoặc UEFI để thêm một lớp bảo vệ ngay từ lúc khởi động máy, dù bạn vẫn nên hiểu rõ những giới hạn của biện pháp này."
+    },
+    {
+      "id": "personal-computers:use-a-security-focused-operating-system",
+      "order": 27,
+      "point": "Sử dụng hệ điều hành chuyên về bảo mật",
+      "priority": "advanced",
+      "details": "Cân nhắc chuyển sang Linux hoặc các bản phân phối tập trung vào bảo mật như Qubes OS hay [Tails](https://awesome-privacy.xyz/operating-systems/desktop-operating-systems/tails) để nâng cao mức độ an toàn và riêng tư."
+    },
+    {
+      "id": "personal-computers:make-use-of-vms",
+      "order": 28,
+      "point": "Tận dụng máy ảo (VM)",
+      "priority": "advanced",
+      "details": "Dùng máy ảo khi thực hiện các thao tác rủi ro cao hoặc thử nghiệm phần mềm đáng ngờ để cô lập mối đe dọa, không ảnh hưởng đến hệ thống chính."
+    },
+    {
+      "id": "personal-computers:compartmentalize",
+      "order": 29,
+      "point": "Phân tách môi trường làm việc và dữ liệu",
+      "priority": "advanced",
+      "details": "Tách biệt tối đa các chương trình và nguồn dữ liệu khác nhau để nếu một phần bị xâm nhập, mức độ thiệt hại cũng bị giới hạn."
+    },
+    {
+      "id": "personal-computers:disable-undesired-features-windows",
+      "order": 30,
+      "point": "Tắt các tính năng không cần thiết trên Windows",
+      "priority": "advanced",
+      "details": "Vô hiệu hóa những \"tính năng\" và dịch vụ chạy nền không cần thiết trên Windows để giảm việc thu thập dữ liệu cũng như tiết kiệm tài nguyên máy."
+    },
+    {
+      "id": "personal-computers:secure-boot",
+      "order": 31,
+      "point": "Bật Secure Boot",
+      "priority": "advanced",
+      "details": "Đảm bảo tính năng Secure Boot đang được bật để ngăn mã độc thay thế trình khởi động (bootloader) và các thành phần phần mềm trọng yếu của máy."
+    },
+    {
+      "id": "personal-computers:secure-ssh-access",
+      "order": 32,
+      "point": "Bảo mật kết nối SSH",
+      "priority": "advanced",
+      "details": "Tăng cường bảo vệ truy cập SSH trước các cuộc tấn công bằng cách đổi cổng mặc định, xác thực bằng khóa SSH (SSH key) và cấu hình tường lửa phù hợp."
+    },
+    {
+      "id": "personal-computers:close-un-used-open-ports",
+      "order": 33,
+      "point": "Đóng các cổng mạng mở không sử dụng",
+      "priority": "advanced",
+      "details": "Tắt các dịch vụ đang mở cổng kết nối ra bên ngoài nếu không còn dùng tới để giảm nguy cơ bị khai thác từ xa và nâng cao an toàn cho máy."
+    },
+    {
+      "id": "personal-computers:implement-mandatory-access-control",
+      "order": 34,
+      "point": "Áp dụng kiểm soát truy cập bắt buộc (MAC)",
+      "priority": "advanced",
+      "details": "Giới hạn chặt quyền truy cập đặc quyền trong hệ thống nhằm giảm thiểu thiệt hại tối đa nếu máy tính chẳng may bị xâm nhập."
+    },
+    {
+      "id": "personal-computers:use-canary-tokens",
+      "order": 35,
+      "point": "Sử dụng mã cảnh báo xâm nhập (Canary Tokens)",
+      "priority": "advanced",
+      "details": "Triển khai các canary token để phát hiện nhanh hơn khi tệp tin hoặc email bị truy cập trái phép, đồng thời thu thập thông tin về kẻ xâm nhập."
+    }
+  ]
+}

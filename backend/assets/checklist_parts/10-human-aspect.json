@@ -1,0 +1,158 @@
+{
+  "order": 10,
+  "slug": "human-aspect",
+  "title": "Yếu tố con người & Phòng tránh lừa đảo",
+  "description": "Phòng tránh các rủi ro bảo mật từ chiêu trò lừa đảo và thao túng tâm lý",
+  "intro": "Phần lớn các vụ rò rỉ dữ liệu, chiếm đoạt tài khoản và tấn công mạng bắt nguồn từ sai sót của chính con người. Danh sách dưới đây gồm những bước bạn nên thực hiện để giảm nguy cơ gặp phải sự cố. Nhiều điểm khá quen thuộc và hiển nhiên, nhưng vẫn rất đáng để rà soát và ghi nhớ.",
+  "icon": "human",
+  "softwareLinks": [],
+  "checklist": [
+    {
+      "id": "human-aspect:verify-recipients",
+      "order": 1,
+      "point": "Xác minh người gửi và người nhận",
+      "priority": "essential",
+      "details": "Email rất dễ bị giả mạo. Hãy xác minh kỹ danh tính người gửi, đặc biệt với các thao tác nhạy cảm, và ưu tiên tự gõ địa chỉ trang web thay vì bấm vào đường dẫn trong email."
+    },
+    {
+      "id": "human-aspect:don-t-trust-your-popup-notifications",
+      "order": 2,
+      "point": "Không tin tưởng các cửa sổ bật lên (pop-up)",
+      "priority": "essential",
+      "details": "Kẻ xấu có thể tạo ra các cửa sổ bật lên giả mạo để đánh cắp thông tin. Luôn kiểm tra kỹ đường dẫn URL trước khi nhập bất kỳ dữ liệu nào vào cửa sổ pop-up."
+    },
+    {
+      "id": "human-aspect:never-leave-device-unattended",
+      "order": 3,
+      "point": "Không để thiết bị không có người trông coi",
+      "priority": "essential",
+      "details": "Thiết bị bỏ quên vẫn có thể bị xâm nhập ngay cả khi đặt mật khẩu mạnh. Hãy bật mã hóa thiết bị và kích hoạt tính năng xóa dữ liệu từ xa như Find My Phone phòng trường hợp bị mất."
+    },
+    {
+      "id": "human-aspect:prevent-camfecting",
+      "order": 4,
+      "point": "Phòng tránh quay lén qua webcam và nghe lén micro",
+      "priority": "essential",
+      "details": "Ngăn chặn nguy cơ bị chiếm quyền camera (camfecting) bằng nắp che webcam và phụ kiện chặn micro. Tắt tiếng trợ lý ảo tại nhà khi không sử dụng hoặc khi trao đổi chuyện nhạy cảm."
+    },
+    {
+      "id": "human-aspect:stay-protected-from-shoulder-surfers",
+      "order": 5,
+      "point": "Chống nhìn trộm màn hình ở nơi công cộng",
+      "priority": "essential",
+      "details": "Dán miếng chống nhìn trộm trên laptop và điện thoại để người xung quanh ở nơi công cộng không thể đọc được nội dung trên màn hình của bạn."
+    },
+    {
+      "id": "human-aspect:educate-yourself-about-phishing-attacks",
+      "order": 6,
+      "point": "Tìm hiểu cách nhận diện tấn công lừa đảo (phishing)",
+      "priority": "essential",
+      "details": "Luôn cảnh giác với các chiêu trò lừa đảo giả mạo (phishing). Kiểm tra kỹ đường dẫn URL, bối cảnh của tin nhắn nhận được, đồng thời áp dụng thói quen bảo mật tốt như bật 2FA và không dùng lại mật khẩu."
+    },
+    {
+      "id": "human-aspect:watch-out-for-stalkerware",
+      "order": 7,
+      "point": "Cảnh giác với phần mềm theo dõi ngầm (stalkerware)",
+      "priority": "essential",
+      "details": "Đề phòng phần mềm theo dõi do người quen lén cài đặt để giám sát bạn. Chú ý các dấu hiệu bất thường như hao pin nhanh và khôi phục cài đặt gốc nếu nghi ngờ thiết bị đã bị cài lén."
+    },
+    {
+      "id": "human-aspect:install-reputable-software-from-trusted-sources",
+      "order": 8,
+      "point": "Cài đặt phần mềm uy tín từ nguồn đáng tin cậy",
+      "priority": "essential",
+      "details": "Chỉ tải phần mềm từ nguồn chính thống và quét kiểm tra tệp bằng các công cụ như [VirusTotal](https://awesome-privacy.xyz/security-tools/online-tools/virus-total) trước khi cài đặt."
+    },
+    {
+      "id": "human-aspect:store-personal-data-securely",
+      "order": 9,
+      "point": "Lưu trữ dữ liệu cá nhân an toàn",
+      "priority": "essential",
+      "details": "Đảm bảo toàn bộ dữ liệu cá nhân lưu trên thiết bị hoặc dịch vụ đám mây đều được mã hóa để ngăn truy cập trái phép."
+    },
+    {
+      "id": "human-aspect:obscure-personal-details-from-documents",
+      "order": 10,
+      "point": "Che kín thông tin cá nhân trên tài liệu trước khi chia sẻ",
+      "priority": "essential",
+      "details": "Khi chia sẻ tài liệu hoặc ảnh chụp giấy tờ, hãy dùng khung màu đặc che kín các thông tin cá nhân để tránh rò rỉ dữ liệu."
+    },
+    {
+      "id": "human-aspect:do-not-assume-a-site-is-secure-just-because-it-i",
+      "order": 11,
+      "point": "Đừng mặc định trang web an toàn chỉ vì có `HTTPS`",
+      "priority": "essential",
+      "details": "HTTPS không đảm bảo trang web đó là chính chủ hay đáng tin cậy. Hãy luôn kiểm tra kỹ đường dẫn URL và thận trọng với dữ liệu cá nhân."
+    },
+    {
+      "id": "human-aspect:use-virtual-cards-when-paying-online",
+      "order": 12,
+      "point": "Sử dụng thẻ ảo khi thanh toán trực tuyến",
+      "priority": "optional",
+      "details": "Dùng thẻ ảo cho các thanh toán trên mạng để bảo vệ thông tin ngân hàng thật và giới hạn rủi ro giao dịch."
+    },
+    {
+      "id": "human-aspect:review-application-permissions",
+      "order": 13,
+      "point": "Rà soát quyền truy cập của ứng dụng",
+      "priority": "optional",
+      "details": "Định kỳ kiểm tra và quản lý quyền ứng dụng để đảm bảo không có app nào truy cập thừa vào các tính năng nhạy cảm trên thiết bị."
+    },
+    {
+      "id": "human-aspect:opt-out-of-public-lists",
+      "order": 14,
+      "point": "Gỡ thông tin khỏi các danh sách công khai",
+      "priority": "optional",
+      "details": "Yêu cầu xóa thông tin của bạn khỏi các cơ sở dữ liệu công khai và danh sách tiếp thị để giảm liên hệ làm phiền cũng như các rủi ro tiềm ẩn."
+    },
+    {
+      "id": "human-aspect:never-provide-additional-pii-when-opting-out",
+      "order": 15,
+      "point": "Không cung cấp thêm thông tin cá nhân khi hủy đăng ký",
+      "priority": "optional",
+      "details": "Không điền thêm thông tin định danh cá nhân (PII) khi yêu cầu hủy đăng ký khỏi các dịch vụ dữ liệu để tránh bị thu thập thêm thông tin."
+    },
+    {
+      "id": "human-aspect:opt-out-of-data-sharing",
+      "order": 16,
+      "point": "Tắt tùy chọn chia sẻ dữ liệu mặc định",
+      "priority": "optional",
+      "details": "Nhiều ứng dụng và dịch vụ bật sẵn tính năng chia sẻ dữ liệu. Hãy chủ động tắt các tùy chọn này để dữ liệu của bạn không bị chuyển cho bên thứ ba."
+    },
+    {
+      "id": "human-aspect:review-and-update-social-media-privacy",
+      "order": 17,
+      "point": "Kiểm tra và cập nhật quyền riêng tư trên mạng xã hội",
+      "priority": "optional",
+      "details": "Thường xuyên xem lại và cập nhật cài đặt trên mạng xã hội vì các nền tảng hay thay đổi điều khoản, có thể làm ảnh hưởng đến thiết lập quyền riêng tư của bạn."
+    },
+    {
+      "id": "human-aspect:compartmentalize",
+      "order": 18,
+      "point": "Tách biệt các hoạt động số theo từng mục đích",
+      "priority": "advanced",
+      "details": "Phân tách riêng từng mảng hoạt động trực tuyến (tài khoản, email, trình duyệt) để hạn chế mức độ lộ lọt dữ liệu nếu xảy ra sự cố ở một nơi."
+    },
+    {
+      "id": "human-aspect:whois-privacy-guard",
+      "order": 19,
+      "point": "Bật tính năng ẩn thông tin tên miền (WhoIs Privacy Guard)",
+      "priority": "advanced",
+      "details": "Sử dụng WhoIs Privacy Guard khi đăng ký tên miền để thông tin cá nhân của bạn không bị hiển thị khi người khác tra cứu công khai."
+    },
+    {
+      "id": "human-aspect:use-a-forwarding-address",
+      "order": 20,
+      "point": "Sử dụng địa chỉ chuyển tiếp thư từ",
+      "priority": "advanced",
+      "details": "Dùng hộp thư bưu điện (PO Box) hoặc địa chỉ chuyển tiếp để các công ty không biết địa chỉ nhà thật, tăng thêm một lớp bảo vệ quyền riêng tư."
+    },
+    {
+      "id": "human-aspect:use-anonymous-payment-methods",
+      "order": 21,
+      "point": "Dùng phương thức thanh toán ẩn danh",
+      "priority": "advanced",
+      "details": "Ưu tiên các phương thức thanh toán ẩn danh như tiền mã hóa để tránh phải khai báo thông tin định danh cá nhân trên mạng."
+    }
+  ]
+}
